@@ -106,6 +106,18 @@ word for word to `docs/notes/` on 2026-12-24 ("§" references in old text point 
   reference if anything is ever in doubt. The loose copies used to sit in the
   repo root; they moved on 2 Sep 2026.
 
+## Cloud sessions
+
+At claude.ai/code, pick the environment **websites** and this repository. The packages install by themselves at the start
+(`.claude/hooks/cloud-setup.sh`). A merge to `main` publishes, the same as from the Mac.
+
+- **Not there:** the owner's signed-in Chrome, anything under `~/` (the Obsidian vault, personal rules and skills) and the keys. A job
+  that needs one of them belongs on the Mac: say so instead of working around it.
+- **Latvian text** goes through the `latvian-writing` skill. If the session does not have it, do not merge Latvian copy: leave the pull
+  request open for a pass on the Mac.
+- **This repository is public.** Never commit a key, a personal rule or anything private.
+- Push early: an idle cloud machine can be taken away with unpushed work on it.
+
 ## Commands
 
 ```bash
