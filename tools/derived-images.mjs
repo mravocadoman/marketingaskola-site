@@ -3,7 +3,7 @@
 //   npm run derived
 //
 //  1. src/img/og-default.jpg       1200x630 site-wide social image (logo on
-//                                  the navy canvas) - used when a page has no
+//                                  the black canvas) - used when a page has no
 //                                  `image:` of its own.
 //  2. <image>-og.jpg               a 1200x630 JPEG twin for every front-matter
 //                                  `image:` (pages + posts). WhatsApp/LinkedIn
@@ -41,7 +41,7 @@ const fresh = (out, ...sources) =>
     const top = Math.round((630 - m.height) / 2) - 14;
     // One cyan tick under the mark - the same device the eyebrows use.
     const tick = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg"><rect x="${left}" y="${top + m.height + 34}" width="56" height="3" fill="#03c3f8"/></svg>`);
-    await sharp({ create: { width: 1200, height: 630, channels: 3, background: '#020d1c' } })
+    await sharp({ create: { width: 1200, height: 630, channels: 3, background: '#000000' } })
       .composite([{ input: logo, left, top }, { input: tick, left: 0, top: 0 }])
       .jpeg({ quality: 88, mozjpeg: true })
       .toFile(out);
@@ -71,7 +71,7 @@ for (const img of images) {
   mkdirSync(dirname(out), { recursive: true });
   await sharp(src)
     .resize({ width: 1200, height: 630, fit: 'cover', position: 'centre', withoutEnlargement: false })
-    .flatten({ background: '#020d1c' })
+    .flatten({ background: '#000000' })
     .jpeg({ quality: 82, mozjpeg: true })
     .toFile(out);
   made++;

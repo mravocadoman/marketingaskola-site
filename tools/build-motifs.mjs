@@ -62,7 +62,7 @@ const PAGES = [
  * a hairline. And because every pixel that is not ground belongs to exactly one
  * piece, the last frame IS the cover: nothing is approximated, nothing is lost.
  *
- * - A pixel is ground when it sits within 12/255 of #020d1c - match-ground's
+ * - A pixel is ground when it sits within 12/255 of the canvas (black) - match-ground's
  *   own tolerance, so on a matched cover everything outside the pieces is
  *   byte-for-byte the page canvas. The build verifies this by reassembling the
  *   pieces and comparing against the cover, and fails loudly if it does not
@@ -73,7 +73,7 @@ const PAGES = [
  *   single step. A piece that is sparse (under 35% of its box) and spans a lot
  *   of the frame is split through its emptiest line, repeatedly, so it spreads
  *   across the frame instead. Solid objects are never split. */
-const CANVAS = [2, 13, 28];
+const SITE_CANVAS = [0, 0, 0];   // social-render passes its own navy
 const CELL = 4, GROUND = 12, MIN_CELLS = 24, MAX_PIECES = 24, WANT_PIECES = 12;
 /* grey 0, white 1, cyan 2 - the tracer's order. Cyan is decided by CHROMA, as a
  * share of the pixel's own brightness, so it holds at any brightness: the dim
@@ -85,7 +85,7 @@ const CELL = 4, GROUND = 12, MIN_CELLS = 24, MAX_PIECES = 24, WANT_PIECES = 12;
 const tone = (r, g, b) => ((b - r) > 0.6 * b && (g - r) > 0.5 * g ? 2
   : (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.8 ? 1 : 0);
 
-async function segment(file) {
+async function segment(file, CANVAS) {
   const { data, info } = await sharp(file).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   const { width: w, height: h } = info;
   const cw = Math.ceil(w / CELL), ch = Math.ceil(h / CELL);
@@ -204,8 +204,8 @@ function clipPath(p, cw, ch, off = 0) {
 /* The pieces of one picture as inline SVG markup. `href` is what each piece's
  * <image> points at; the site passes its /img/gen/ path, the social renderer a
  * file URL (tools/social-render.mjs animates a carousel cover with it). */
-export async function piecesSvg(file, href, id, alt) {
-  const { w, h, cw, ch, pieces: parts } = await segment(file);
+export async function piecesSvg(file, href, id, alt, canvas = SITE_CANVAS) {
+  const { w, h, cw, ch, pieces: parts } = await segment(file, canvas);
   /* Each clip reaches one cell PAST its piece - into ground, and into pieces
    * drawn before it - never into a later one. An anti-aliased clip edge takes
    * coverage from the pixels it crosses; drawn tight, that thinned a white
@@ -237,7 +237,7 @@ export async function piecesSvg(file, href, id, alt) {
   // Reassemble and compare. The pieces must BE the cover: worst 32px block
   // within 3/255. An unmatched ground is what breaks this, and says so.
   const uri = 'data:image/png;base64,' + (await sharp(file).png().toBuffer()).toString('base64');
-  const probe = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}"><rect width="${w}" height="${h}" fill="#020d1c"/>` +
+  const probe = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}"><rect width="${w}" height="${h}" fill="rgb(${canvas})"/>` +
     `<defs>${clips.map((d, k) => `<clipPath id="p${k}"><path d="${d}"/></clipPath>`).join('')}</defs>` +
     clips.map((_, k) => `<image xlink:href="${uri}" width="${w}" height="${h}" clip-path="url(#p${k})"/>`).join('') + '</svg>';
   const a = await sharp(file).removeAlpha().raw().toBuffer();
@@ -252,7 +252,7 @@ export async function piecesSvg(file, href, id, alt) {
     worst = Math.max(worst, s / n);
   }
   if (worst > 3) throw new Error(`${path.basename(file)}: pieces differ from the cover by ${worst.toFixed(1)}/255 in one block - ` +
-    `is its ground #020d1c? run: node tools/match-ground.mjs ${file}`);
+    `is its ground rgb(${canvas})? run: node tools/match-ground.mjs ${file}`);
 
   // --i spans 0-20 at most, so a busy cover takes as long as a 20-part motif (~2s)
   const step = parts.length > 21 ? 20 / (parts.length - 1) : 1;

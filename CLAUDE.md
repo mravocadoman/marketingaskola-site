@@ -33,10 +33,10 @@ word for word to `docs/notes/` on 2026-12-24 ("§" references in old text point 
   of the white background at all"). **OWNER RULES: no gradients ever; no
   white/light page backgrounds; WCAG-safe contrast; generous scale — never
   shave section padding to fit content.**
-  ONE canvas `#020d1c` plus ONE lighter band surface `--band` `#0e2743`
-  for alternate sections (3 Oct 2026, see "Sections had to separate" below).
-  Those are the only two page grounds; nothing else changes background. Cards `#00152c` + mandatory 1px `rgba(255,255,255,.08)`
-  hairline; `#051e35` for inputs/hover fills/inset wells; depth = hairlines,
+  ONE canvas, **black `#000000`** (owner, 30 Dec 2026; it was navy `#020d1c`), plus ONE
+  lighter band surface `--band` `#1f1f1f` for alternate sections (3 Oct 2026, see "Sections had to separate" below).
+  Those are the only two page grounds; nothing else changes background. Cards `#0e0e0e` + mandatory 1px `rgba(255,255,255,.08)`
+  hairline; `#181818` for inputs/hover fills/inset wells; depth = hairlines,
   NEVER box-shadows or glows (relaxed 9 Oct 2026 for HARD, unblurred offsets
   on hovered and clickable things only - see "v7 alive" below). Three text tiers ONLY: headings `#ffffff`,
   body `#c9d8e8`, muted `#8ba3bd` (the floor — nothing dimmer ever carries
@@ -51,9 +51,9 @@ word for word to `docs/notes/` on 2026-12-24 ("§" references in old text point 
   (`.hgrid.hgrid--3 > .cell` with `.cell-idx`), ledger stats (`.stats`/`.stat`
   with `.num` + cyan `.sfx`, `.stats--row` horizontal), evidence `.panel`
   (cyan top bar + corner ticks — max 1-2 per page), unboxed `.steps`,
-  hairline `.testimonial` columns, `.cta-band` (the ONE `#00152c` full-bleed
+  hairline `.testimonial` columns, `.cta-band` (the ONE `#0e0e0e` full-bleed
   band per page), boxed `.cta` panel for inner pages. Buttons: cyan fill +
-  `#020d1c` text, radius 4px, hover `#45d4fa` (since 9 Oct 2026 it also lifts
+  black text, radius 4px, hover `#45d4fa` (since 9 Oct 2026 it also lifts
   onto a hard white offset - see "v7 alive"; still no glow);
   `.btn--ghost` white 0.32 border. `.form-embed` stays a WHITE document card
   (Tally renders dark text — deliberate exception). `.sec--dark`/`.sec--soft`

@@ -1,7 +1,7 @@
 /* ==========================================================================
    Mārketinga Skola — design system v5 "ledger" (dark-first, Aug 2026)
-   ONE canvas: #020d1c everywhere — the background never changes color.
-   Cards are #00152c + a mandatory 1px hairline; depth = hairlines, never
+   ONE canvas: black #000000 (owner, 30 Dec 2026; was navy #020d1c). Every
+   surface above it is a NEUTRAL grey, never navy. Cards are #0e0e0e + a mandatory 1px hairline; depth = hairlines, never
    shadows. Three text tiers only (#fff / #c9d8e8 / #8ba3bd — the floor).
    Cyan #03c3f8 is a SIGNAL with a fixed budget: primary CTA (one per
    viewport), eyebrow index + tick, stat suffixes + at most one numeral per
@@ -12,14 +12,14 @@
    ========================================================================== */
 
 :root {
-  --canvas: #020d1c;
-  --card: #00152c;
-  --card2: #051e35;
+  --canvas: #000000;
+  --card: #0e0e0e;
+  --card2: #181818;
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.16);
   --line-hover: rgba(255, 255, 255, 0.28);
   --cyan: #03c3f8;
-  --navy-ink: #00152c;  /* ink for the cyan topbar - 8.9:1 on #03c3f8 */
+  --navy-ink: #000000;  /* ink for the cyan topbar - 10:1 on #03c3f8 */
   --topbar-h: 32px;     /* the header sticks below this; keep them in sync */
   --cyan-hover: #45d4fa;
   --link: #03c3f8;        /* interactive text — flips on .paper */
@@ -27,11 +27,11 @@
   --heading: #ffffff;
   --body: #c9d8e8;
   --muted: #8ba3bd;
-  --well: #051e35;         /* inset fill: inputs, hover wells */
+  --well: #181818;         /* inset fill: inputs, hover wells */
   /* The one lighter surface, for banded sections. 1.29:1 against the canvas:
      --card (1.06) and --well (1.15) were measured as invisible across a full
      section, which is what made an earlier attempt at this read as nothing. */
-  --band: #0e2743;
+  --band: #1f1f1f;
   --warn: #ff9b9b;         /* validation only - never decorative */
   /* --- type scale (tools/apply-type-scale.mjs) --- */
   --t-micro: 0.75rem;   /* 12-12px · uppercase tracked micro-labels ONLY */
@@ -124,7 +124,7 @@ p { margin: 0 0 1.15em; }
    exception to the cyan budget, after the WhatsApp float — the phone number
    and the address are the two things a service buyer looks for first, so they
    get the one loud surface on the site and they never scroll away.
-   Navy #00152c on cyan #03c3f8 measures 8.9:1, comfortably past WCAG AAA;
+   Black on cyan #03c3f8 measures 10:1, comfortably past WCAG AAA;
    never lighten the ink toward --muted here, that tier is for the dark canvas
    and would fail on this ground. The strip sticks and the header sticks below
    it, so --topbar-h has to match the real height at every width. */
@@ -147,7 +147,7 @@ p { margin: 0 0 1.15em; }
 
 /* ---------- header ---------- */
 .header {
-  background: rgba(2, 13, 28, 0.88);
+  background: rgba(0, 0, 0, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   position: sticky;
@@ -372,7 +372,7 @@ main > .sec:first-child, main > section:first-child { border-top: 0; }
   padding: clamp(56px, 6.5vw, 92px) 0 0;
 }
 .sec--hero[style*="--bg"] { background-image: var(--bg); background-size: cover; background-position: center; position: relative; }
-.sec--hero[style*="--bg"]::before { content: ""; position: absolute; inset: 0; background: rgba(2, 13, 28, 0.92); }
+.sec--hero[style*="--bg"]::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.92); }
 .sec--hero > .container { position: relative; z-index: 1; }
 .sec--hero h1 { margin-bottom: 0.45em; }
 .sec--hero .sub { font-size: var(--t-lead); line-height: 1.55; color: var(--body); max-width: 56ch; margin: 0; }
@@ -890,7 +890,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
    its own; the hairlines are what actually draw the edge, so do not remove
    them thinking the fill is doing the work. */
 .sec--band, .sec--alt { background: var(--band); border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
-.sec--band, .sec--alt { --card: #1a3a5c; --well: #1d4166; }
+.sec--band, .sec--alt { --card: #2b2b2b; --well: #363636; }
 /* Cards in a band take the band's own surface, so the band reads as ONE
    tone divided by hairlines, not a dark grid laid on a lighter section
    (owner, 11 Oct 2026: "too much of a mix... doesn't read as professional"). */
@@ -1062,7 +1062,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
    Source order is text first, so on phones the copy and the CTA stay above the
    image instead of being pushed down by it - the same reason the homepage hero
    was reworked on 3 Sep. The figure carries the canvas colour, not --card: the
-   artwork is generated ON #020d1c, so a card-coloured box behind it would draw
+   artwork is generated ON #000000, so a card-coloured box behind it would draw
    a visible rectangle around a picture that already blends into the page. */
 .page-hero--media .hero-grid2 {
   display: grid;
@@ -1070,7 +1070,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
   gap: clamp(32px, 4.5vw, 72px);
   align-items: center;
 }
-/* No frame and no fill. The artwork is generated ON #020d1c and measures
+/* No frame and no fill. The artwork is generated ON #000000 and measures
    within 3-6/255 of --canvas at its corners, so it blends into the section
    and reads as drawn on the page rather than as a picture sitting on it.
    Do not put the border back without re-checking those corner values. */
@@ -1376,7 +1376,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
   .reveal.in { opacity: 1; transform: none; }
 }
 
-.skip-link { position: absolute; left: -9999px; top: 0; background: #fff; color: #020d1c; padding: 12px 18px; z-index: 100; }
+.skip-link { position: absolute; left: -9999px; top: 0; background: #fff; color: #000; padding: 12px 18px; z-index: 100; }
 .skip-link:focus { left: 0; }
 
 /* ==========================================================================
@@ -1520,7 +1520,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
 .media figcaption {
   position: absolute; left: 0; right: 0; bottom: 0;
   padding: 13px 18px;
-  background: rgba(2, 13, 28, 0.82);
+  background: rgba(0, 0, 0, 0.82);
   border-top: 1px solid var(--line);
   font-size: var(--t-micro); letter-spacing: 0.12em; text-transform: uppercase; color: #c9d8e8;
 }
@@ -1696,7 +1696,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
 .to-top {
   position: fixed; right: 22px; bottom: 82px; z-index: 70;
   width: 44px; height: 44px; display: grid; place-items: center;
-  background: #00152c; color: #ffffff;
+  background: var(--card2); color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 0;
   opacity: 0; pointer-events: none; transform: translateY(8px);
   transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
@@ -1725,11 +1725,11 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
 }
 .page-hero--cover .hero-bg { position: absolute; inset: 0; z-index: -2; margin: 0; overflow: hidden; }
 .page-hero--cover .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
-.page-hero--cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(2, 13, 28, 0.74); }
+.page-hero--cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(0, 0, 0, 0.74); }
 .page-hero--cover .container { position: relative; }
 @media (max-width: 640px) {
   .page-hero--cover { min-height: 0; }
-  .page-hero--cover::before { background: rgba(2, 13, 28, 0.82); }
+  .page-hero--cover::before { background: rgba(0, 0, 0, 0.82); }
 }
 
 /* Article reading column — the ONE place the article grid is defined.
@@ -2216,7 +2216,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
 /* The popup is an invitation to the quiz now, not a form. */
 .lm-panel .btn-wrap { margin-top: 26px; }
 
-.lm { position: fixed; inset: 0; z-index: 200; background: rgba(2, 13, 28, .82); display: grid; place-items: center; padding: 20px; overflow-y: auto; }
+.lm { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .82); display: grid; place-items: center; padding: 20px; overflow-y: auto; }
 .lm-panel { position: relative; width: 100%; max-width: 620px; background: var(--card); border: 1px solid var(--line-strong); padding: clamp(24px, 4vw, 44px); }
 .lm-panel::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: var(--cyan); }
 .lm-panel h2 { font-size: var(--t-d2); margin: 10px 0 0; }
@@ -2250,7 +2250,7 @@ p + .row.reviews { margin-top: clamp(32px, 4vw, 48px); }
 
 /* ---------- in-article infographic: generated text-free artwork + HTML legend ---------- */
 /* The card colour is a TOKEN, not #fff: inside .paper it resolves to white for
-   articles, on the dark marketing pages it resolves to #00152c. Hard-coding
+   articles, on the dark marketing pages it resolves to #0e0e0e. Hard-coding
    white punched a light slab into the dark canvas - the same artifact
    `.img--card` was deleted for. */
 /* The figure sits flush on the page, so its ground must equal the page ground -

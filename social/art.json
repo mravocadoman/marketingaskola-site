@@ -1,5 +1,5 @@
 {
-  "_comment": "Artwork for social/calendar.json posts, never shipped with the site. Generate: node tools/generate-images.mjs --manifest=social/art.json --out=social/art [--only=<id> --force]. Then node tools/match-ground.mjs social/art/<id>.webp, and trim the empty margin to the drawing plus 3% so it fills the slide (12 Oct 2026: done with sharp trim against #020d1c).",
+  "_comment": "Artwork for social/calendar.json posts, never shipped with the site. Generate: node tools/generate-images.mjs --manifest=social/art.json --out=social/art [--only=<id> --force]. Then node tools/match-ground.mjs --canvas=020d1c social/art/<id>.webp, and trim the empty margin to the drawing plus 3% so it fills the slide (12 Oct 2026: done with sharp trim against #020d1c).",
   "slots": [
     {
       "id": "social-meta-ai-video",

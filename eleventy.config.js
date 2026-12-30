@@ -502,7 +502,7 @@ module.exports = function (eleventyConfig) {
        - a section holding a MOTIF is never banded. In-page motifs are frameless
          (`.media--motif`/`.cell-media--motif` set `background: none`) and the
          pieces SVG paints no ground of its own, so the section colour shows
-         between the pieces while each piece carries a margin of #020d1c - a
+         between the pieces while each piece carries a margin of #000000 - a
          lighter ground would draw a dark halo around every piece.
        - an existing `.sec--band` or `.cta-band` counts as a band, so two never
          end up touching and reading as one tall block. */

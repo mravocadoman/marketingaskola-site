@@ -16,7 +16,7 @@
      costs nothing and stays out of the way of the tags that do work - title, description and image alt. #}
   {% if keywords %}<meta name="keywords" content="{{ keywords | join(", ") if keywords is iterable and keywords is not string else keywords }}">{% endif %}
   {% if not noindex %}<link rel="canonical" href="{{ pageUrl }}">{% endif %}
-  <meta name="theme-color" content="#020d1c">
+  <meta name="theme-color" content="#000000">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:locale" content="lv_LV">
   <meta property="og:type" content="{% if isArticle %}article{% else %}website{% endif %}">

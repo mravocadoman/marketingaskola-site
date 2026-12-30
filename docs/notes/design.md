@@ -2,6 +2,26 @@
 
 Moved word for word from CLAUDE.md on 2026-12-24. Newest facts win: many entries are dated.
 
+## The site is black (30 Dec 2026)
+
+Owner: *"change the slides backgrounds, and my entire website's background to black."* Older entries below still
+say `#020d1c`, `#00152c`, `#051e35`, `#0e2743`: read them as the tokens they were.
+
+| Token | Was | Now |
+|---|---|---|
+| `--canvas` | `#020d1c` | `#000000` |
+| `--card` | `#00152c` | `#0e0e0e` |
+| `--card2`, `--well` | `#051e35` | `#181818` |
+| `--band` (card, well inside it) | `#0e2743` (`#1a3a5c`, `#1d4166`) | `#1f1f1f` (`#2b2b2b`, `#363636`) |
+| `--navy-ink` | `#00152c` | `#000000` |
+
+- **Surfaces are neutral greys, never navy**: a navy card on black reads as a leftover. The band keeps its 1.27:1 step.
+- **The artwork was recoloured, not redrawn.** Every navy-ground picture had its black point moved from the old canvas to
+  black and its dark navy fills made neutral; greys, white and cyan stayed. Then `npm run motifs`, `npm run derived`.
+- `match-ground.mjs` and `build-motifs.mjs` now treat black as the ground. **Social carousels are still navy**: their art
+  needs `match-ground.mjs --canvas=020d1c`, and `social-render.mjs` passes that canvas to `piecesSvg` itself.
+- White article infographics keep navy ink on white. The newsletter template still has its navy header.
+
 ## Sections had to separate, and the page was too dark (3 Oct 2026)
 
 Owner: *"make the sections in the website easier to separate; probably applying

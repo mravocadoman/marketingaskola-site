@@ -35,7 +35,7 @@ const CONCURRENCY = Number(arg('concurrency', 4));
 
 // The house style is appended to every prompt so a single edit re-tunes the set.
 const STYLE_SUFFIX =
-  ' Flat editorial vector artwork on a solid dark navy background (#020d1c). ' +
+  ' Flat editorial vector artwork on a solid pure black background (#000000). ' +
   'Strictly flat colour blocking: absolutely no gradients, no glow, no bloom, no neon, ' +
   'no 3D rendering, no glossy reflections, no drop shadows, no vignette. ' +
   'Single accent colour cyan #03c3f8 used sparingly, plus white and cool grey #8ba3bd. ' +
@@ -70,11 +70,11 @@ const PAPER_SUFFIX =
   'punctuation around the text itself.';
 
 const DARK_INFO_SUFFIX =
-  ' A flat editorial diagram on one solid uniform very dark navy #020d1c background, edge to edge. It must look designed and confident, not like documentation. ' +
-  'NO BACKGROUND DECORATION: the dark navy is empty. No construction layer, no grid, no lattice, no dashed guides, no registration marks, no tick scales, no faint linework of any kind anywhere in the frame or at its edges. Depth comes from the weight of the drawings alone. ' +
+  ' A flat editorial diagram on one solid uniform pure black #000000 background, edge to edge. It must look designed and confident, not like documentation. ' +
+  'NO BACKGROUND DECORATION: the black is empty. No construction layer, no grid, no lattice, no dashed guides, no registration marks, no tick scales, no faint linework of any kind anywhere in the frame or at its edges. Depth comes from the weight of the drawings alone. ' +
   'TYPOGRAPHY: the headline sits top-left, large and bold in pure white #ffffff, ending in a small cyan #03c3f8 full stop. Each column carries a small two-digit index in cyan with a short cyan rule, a bold white label, and a note in cool grey #8ba3bd. Columns are divided only by single 1px hairlines - no boxes, no cards, no panels, no rounded corners. ' +
   'THE DRAWINGS ARE THE MAIN EVENT: under each column sits ONE bold diagram that makes that subject immediately clear, drawn LARGE - each one fills its column and is the biggest thing in the frame after the headline. Strong weight contrast: the subject is drawn in confident heavy white strokes with solid filled shapes, against the faint construction layer. Exactly one shape per column is filled SOLID cyan #03c3f8 - a real filled block, not an outline. Recognisable icons and simple human figures are welcome wherever they make the subject clearer, drafted from the same geometric strokes, square-cornered and flat, never soft rounded clip art and never a portrait-like face standing in for a real person. The three drawings must be clearly DIFFERENT from one another. ' +
-  'COMPOSITION: headline, columns and drawings are spaced to fill the frame top to bottom with no dead band at the bottom, but the space around them stays plain dark navy. ' +
+  'COMPOSITION: headline, columns and drawings are spaced to fill the frame top to bottom with no dead band at the bottom, but the space around them stays plain black. ' +
   'Strictly flat: no gradients, no glow, no bloom, no 3D, no perspective, no drop shadows, no vignette. Subtle fine film grain. ' +
   'Spell every Latvian word exactly as given, with correct diacritics; add no other words, no logos, no watermarks. ' +
   'The guillemets in this prompt only mark where a string starts and ends - never draw quotation marks, guillemets or any other punctuation around the text itself.';

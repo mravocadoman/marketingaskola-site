@@ -278,7 +278,7 @@ async function recordCover(p, dir) {
 }
 
 for (const p of posts) {
-  if (p.motion && p.art && p.format.startsWith('carousel')) p._pieces = (await piecesSvg(path.join(ROOT, p.art), fileUrl(p.art), 'cover', '')).svg;
+  if (p.motion && p.art && p.format.startsWith('carousel')) p._pieces = (await piecesSvg(path.join(ROOT, p.art), fileUrl(p.art), 'cover', '', [2, 13, 28])).svg;
   const { size, slides } = layoutOf(p);
   const dir = path.join(OUT, p.id);
   fs.rmSync(dir, { recursive: true, force: true });

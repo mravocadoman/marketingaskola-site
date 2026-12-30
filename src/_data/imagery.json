@@ -6,7 +6,7 @@
       "placement": "Full-width band between the .page-hero section and section 01 \"Kursu katalogs\" — a new <figure class=\"img img--plain\"> directly above the {% include \"course-catalog.njk\" %} block.",
       "aspect": "landscape",
       "alt": "Abstrakts kāpņveida grafiskais motīvs, kas attēlo kursu programmas soļus",
-      "prompt": "Flat vector editorial illustration on a solid near-black navy #020d1c background: an ascending staircase of five flat horizontal bars of unequal width in cool grey #c9d8e8 and white, exactly one bar filled solid cyan #03c3f8, set behind a sparse hairline dot grid in dim slate. Asymmetric, weight pushed to the right, wide empty navy at the left. Absolutely no text, letters or numbers, no gradients, no glow, no 3D, no soft shadows. Subtle film grain.",
+      "prompt": "Flat vector editorial illustration on a solid pure black #000000 background: an ascending staircase of five flat horizontal bars of unequal width in cool grey #c9d8e8 and white, exactly one bar filled solid cyan #03c3f8, set behind a sparse hairline dot grid in dim slate. Asymmetric, weight pushed to the right, wide empty black at the left. Absolutely no text, letters or numbers, no gradients, no glow, no 3D, no soft shadows. Subtle film grain.",
       "rationale": "The hub page runs hero straight into a dense catalog list with nothing visual to separate them; a curriculum/system motif sets the topic before the grid."
     },
     {
@@ -42,7 +42,7 @@
       "placement": "Inside .course-body, immediately above the opening <p class=\"lead\">, full column width.",
       "aspect": "landscape",
       "alt": "Abstrakts īsformāta video motīvs no trim vertikāliem kadriem",
-      "prompt": "Flat vector editorial graphic on a solid near-black navy #020d1c background: three tall narrow vertical panels overlapping like swiped cards, cool grey #c9d8e8 and white with crisp 1px hairline edges, the centre panel carrying one small solid cyan #03c3f8 triangle. Along the lower edge, a row of flat vertical tick marks of varying height, two of them cyan. Strong negative space above. No text, no numbers, no UI chrome, no gradients, no glow, no 3D, subtle film grain.",
+      "prompt": "Flat vector editorial graphic on a solid pure black #000000 background: three tall narrow vertical panels overlapping like swiped cards, cool grey #c9d8e8 and white with crisp 1px hairline edges, the centre panel carrying one small solid cyan #03c3f8 triangle. Along the lower edge, a row of flat vertical tick marks of varying height, two of them cyan. Strong negative space above. No text, no numbers, no UI chrome, no gradients, no glow, no 3D, subtle film grain.",
       "rationale": "The short-form vertical format is the whole subject of the course; tall stacked frames plus a tick waveform separate it instantly from the Meta tile cluster."
     },
     {
@@ -51,7 +51,7 @@
       "placement": "Inside the hgrid--3 grid, cell 01 (Videokurss) — after <span class=\"cell-idx\">01</span> and before the .course-tag label.",
       "aspect": "square",
       "alt": "Abstrakts videokursa motīvs — sadaļu plātnes ar progresa joslu",
-      "prompt": "Flat vector editorial graphic, square, on a solid near-black navy #020d1c background: three stacked wide 16:9 plates receding upward in cool grey #c9d8e8 with 1px hairline borders, the front plate crossed by a single flat cyan #03c3f8 progress bar and a small cyan square marker. Strictly orthographic, no perspective distortion, composition pushed left, deep empty navy at the upper right. No text, letters, numbers or interface chrome, no gradients, no glows, no 3D render, subtle film grain.",
+      "prompt": "Flat vector editorial graphic, square, on a solid pure black #000000 background: three stacked wide 16:9 plates receding upward in cool grey #c9d8e8 with 1px hairline borders, the front plate crossed by a single flat cyan #03c3f8 progress bar and a small cyan square marker. Strictly orthographic, no perspective distortion, composition pushed left, deep empty black at the upper right. No text, letters, numbers or interface chrome, no gradients, no glows, no 3D render, subtle film grain.",
       "rationale": "Three product cells currently carry only a tag and a paragraph; a small square object per cell makes the products page read as a shelf rather than a list."
     },
     {
@@ -60,7 +60,7 @@
       "placement": "Inside the hgrid--3 grid, cell 02 (Bezmaksas e-grāmata) — after <span class=\"cell-idx\">02</span>, before the .course-tag label.",
       "aspect": "square",
       "alt": "Abstrakts e-grāmatas motīvs — vēdeklī izklātas lapas",
-      "prompt": "Flat vector editorial graphic, square, on a solid near-black navy #020d1c background: a loosely fanned stack of rectangular sheets seen from above at a slight angle, pale cool grey #c9d8e8 faces with crisp 1px hairline edges, one sheet in the middle flat cyan #03c3f8 and protruding from the stack. Clean flat shapes, no perspective shading, generous empty navy around the stack. No text, letters or numbers, no gradients, no glow, no 3D render, subtle grain.",
+      "prompt": "Flat vector editorial graphic, square, on a solid pure black #000000 background: a loosely fanned stack of rectangular sheets seen from above at a slight angle, pale cool grey #c9d8e8 faces with crisp 1px hairline edges, one sheet in the middle flat cyan #03c3f8 and protruding from the stack. Clean flat shapes, no perspective shading, generous empty black around the stack. No text, letters or numbers, no gradients, no glow, no 3D render, subtle grain.",
       "rationale": "Needs a product thumbnail that is deliberately NOT the e-book cover object used on /bezmaksas-e-gramata/ — sheets from above versus an upright cover."
     },
     {
@@ -69,7 +69,7 @@
       "placement": "Inside the hgrid--3 grid, cell 03 (100 Instagram Stories veidnes) — after <span class=\"cell-idx\">03</span>, before the .course-tag label.",
       "aspect": "square",
       "alt": "Abstrakts veidņu režģis ar vertikāliem laukiem",
-      "prompt": "Flat vector editorial graphic, square, on a solid near-black navy #020d1c background: a tidy four-by-four grid of small vertical rounded rectangles with 1px cool grey #c9d8e8 hairline outlines, each holding a differently placed flat grey block, exactly one cell filled solid cyan #03c3f8. Rigid modular composition with a breathing margin of empty navy around the whole grid. No text, letters, numbers, icons or interface chrome, no gradients, no glow, no 3D, subtle film grain.",
+      "prompt": "Flat vector editorial graphic, square, on a solid pure black #000000 background: a tidy four-by-four grid of small vertical rounded rectangles with 1px cool grey #c9d8e8 hairline outlines, each holding a differently placed flat grey block, exactly one cell filled solid cyan #03c3f8. Rigid modular composition with a breathing margin of empty black around the whole grid. No text, letters, numbers, icons or interface chrome, no gradients, no glow, no 3D, subtle film grain.",
       "rationale": "Templates are a set, not an object — a dense modular grid communicates \"many ready-made layouts\" and contrasts with the other two square cells."
     },
     {
@@ -78,7 +78,7 @@
       "placement": "Right column of the .row.cols-2 in section 01 — replaces the existing <figure class=\"img\"> pointing at /img/2025/02/Untitled-design.webp.",
       "aspect": "portrait",
       "alt": "E-grāmatas vāka grafiskais attēlojums uz tumša fona",
-      "prompt": "Flat vector editorial graphic, portrait, on a solid near-black navy #020d1c background: one upright rectangular book cover seen straight on, pale cool grey #c9d8e8 face with a thin white hairline border and a bold flat cyan #03c3f8 quarter-circle arc filling its lower corner, a narrow cyan spine edge at the left, and a hard-edged darker navy rectangle offset behind it as a purely graphic cast shadow. Centred object, wide empty navy above. No text, letters or numbers, no gradients, no glow, no 3D, subtle grain.",
+      "prompt": "Flat vector editorial graphic, portrait, on a solid pure black #000000 background: one upright rectangular book cover seen straight on, pale cool grey #c9d8e8 face with a thin white hairline border and a bold flat cyan #03c3f8 quarter-circle arc filling its lower corner, a narrow cyan spine edge at the left, and a hard-edged darker grey rectangle offset behind it as a purely graphic cast shadow. Centred object, wide empty black above. No text, letters or numbers, no gradients, no glow, no 3D, subtle grain.",
       "rationale": "The download page's only image is a legacy light-background WordPress cover that fights the dark canvas; a cover-like object is the one thing this page must show."
     },
     {
@@ -87,7 +87,7 @@
       "placement": "Inside .course-body of section 01, after the two intro paragraphs and directly above the <h2>Kāpēc mārketinga konsultācijas ir vērtīgas</h2>.",
       "aspect": "landscape",
       "alt": "Divi profili viens pretī otram ar vienu ciānkrāsas kvadrātu starp tiem — individuāla konsultācija",
-      "prompt": "A one-to-one conversation. Two simplified head-and-shoulders profile silhouettes face each other, one off-white entering from the left edge and one cool grey entering from the right edge, both cropped by their edge. A single solid cyan square sits between them where their eyelines meet. No facial features, no outlines. Large calm empty navy above and below.",
+      "prompt": "A one-to-one conversation. Two simplified head-and-shoulders profile silhouettes face each other, one off-white entering from the left edge and one cool grey entering from the right edge, both cropped by their edge. A single solid cyan square sits between them where their eyelines meet. No facial features, no outlines. Large calm empty black above and below.",
       "rationale": "The longest pure-text page on the list, and the only one whose subject is a conversation — the sole slot using human forms, which keeps it distinct from all eight abstract motifs."
     },
     {
@@ -96,7 +96,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Abstrakta tumša ilustrācija ar piecām dažāda augstuma vertikālām līnijām un ciāna punktiem, kas simbolizē digitālā mārketinga tendences",
-      "prompt": "Flat vector editorial illustration on a solid near-black navy #020d1c field. Five slender vertical hairlines of unequal ascending height rise from the lower right, each capped by a small flat cyan #03c3f8 disc; one wide thin cyan arc sweeps behind them; cool grey #3d5063 tick marks rule the baseline. Large empty navy space upper left, asymmetric, subtle film grain. No text, letters, numbers, logos or interface elements. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on a solid pure black #000000 field. Five slender vertical hairlines of unequal ascending height rise from the lower right, each capped by a small flat cyan #03c3f8 disc; one wide thin cyan arc sweeps behind them; cool grey #3d5063 tick marks rule the baseline. Large empty black space upper left, asymmetric, subtle film grain. No text, letters, numbers, logos or interface elements. No gradients, no glow, no 3D.",
       "rationale": "Trend-forecast piece — an ascending marker field reads as direction without charts or numerals."
     },
     {
@@ -105,7 +105,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Tumšs grafiskais motīvs ar pelēkām teksta joslām, no kurām viena ciāna josla izlaužas tālu uz labo pusi",
-      "prompt": "Flat vector editorial composition on solid near-black navy #020d1c. A left-aligned stack of blank rounded bars in cool grey #3d5063 suggests paragraph blocks with absolutely no letterforms; one bar is flat cyan #03c3f8 and runs far past the others toward the right edge, ending in a small cyan circle. Wide negative space at right, one white #ffffff hairline rule. Subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial composition on solid pure black #000000. A left-aligned stack of blank rounded bars in cool grey #3d5063 suggests paragraph blocks with absolutely no letterforms; one bar is flat cyan #03c3f8 and runs far past the others toward the right edge, ending in a small cyan circle. Wide negative space at right, one white #ffffff hairline rule. Subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Copywriting article — a single line breaking out of a grey block is the idea of a converting line."
     },
     {
@@ -114,7 +114,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Tumšs režģis no maziem kvadrātiem, kur daži ir izkrituši no līnijas un iezīmēti ciāna krāsā, attēlojot kļūdas reklāmās",
-      "prompt": "Flat vector editorial graphic on solid near-black navy #020d1c. A precise grid of small flat cool grey #3d5063 squares occupies the lower right; four squares are knocked out of alignment and tilted, two of them flat cyan #03c3f8, and one square is missing entirely leaving a clean void. A white #ffffff hairline crosses the grid and snaps mid-way. Vast empty navy above, asymmetric, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial graphic on solid pure black #000000. A precise grid of small flat cool grey #3d5063 squares occupies the lower right; four squares are knocked out of alignment and tilted, two of them flat cyan #03c3f8, and one square is missing entirely leaving a clean void. A white #ffffff hairline crosses the grid and snaps mid-way. Vast empty black above, asymmetric, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Article on common Facebook ad mistakes — a broken grid states error without any warning-icon cliché."
     },
     {
@@ -123,7 +123,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Septiņas vienkāršas ģeometriskas formas rindā uz tumša fona, kas attēlo digitālā mārketinga rīku komplektu",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Seven distinct primitive shapes — circle, half-disc, thin bar, ring, quarter-arc, square, triangle — sit in one uneven row on a single white #ffffff hairline shelf, spaced like a modular kit; two shapes are flat cyan #03c3f8, the rest cool grey #55697e and white. Generous empty navy above and left, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Seven distinct primitive shapes — circle, half-disc, thin bar, ring, quarter-arc, square, triangle — sit in one uneven row on a single white #ffffff hairline shelf, spaced like a modular kit; two shapes are flat cyan #03c3f8, the rest cool grey #55697e and white. Generous empty black above and left, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Roundup of seven tools — a kit of primitives reads as a toolset with zero app iconography."
     },
     {
@@ -132,7 +132,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Tumšs motīvs ar svaru sviru, kur ciāna disks nosvērts pret plānu pelēku disku kaudzi, simbolizējot reklāmas izmaksas",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. A long thin white #ffffff beam balances on a small triangular fulcrum, tipped off-centre: one end carries a single large flat cyan #03c3f8 disc, the other a leaning stack of thin cool grey #3d5063 discs. Composition pushed to the lower left, wide empty navy upper right, subtle film grain. No text, letters, numbers, currency symbols, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. A long thin white #ffffff beam balances on a small triangular fulcrum, tipped off-centre: one end carries a single large flat cyan #03c3f8 disc, the other a leaning stack of thin cool grey #3d5063 discs. Composition pushed to the lower left, wide empty black upper right, subtle film grain. No text, letters, numbers, currency symbols, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Budget/cost explainer — a balance beam carries the price question without showing any figures."
     },
     {
@@ -141,7 +141,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Augsta kontrasta izgriezta cilvēka fotogrāfija uz tumša fona ar lielu ciāna apli un baltiem lokiem aiz muguras",
-      "prompt": "High-contrast black-and-white cut-out photograph of one standing person, cleanly masked at the edges, placed right of centre on a solid near-black navy #020d1c field. Behind their shoulder sits one large flat cyan #03c3f8 circle, partly overlapped by the figure, with three concentric white #ffffff hairline arcs stepping up to the left. Flat graphic collage, heavy negative space left, subtle film grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "High-contrast black-and-white cut-out photograph of one standing person, cleanly masked at the edges, placed right of centre on a solid pure black #000000 field. Behind their shoulder sits one large flat cyan #03c3f8 circle, partly overlapped by the figure, with three concentric white #ffffff hairline arcs stepping up to the left. Flat graphic collage, heavy negative space left, subtle film grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Agency-and-growth page — the brand's own cut-out-person collage language, used once in the set for a human anchor."
     },
     {
@@ -150,7 +150,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Četri kanālu simboli — meklēšanas rinda, aploksne, video kadrs un ciāna ieraksta kvadrāts — uz tumša fona",
-      "prompt": "The channels digital marketing actually runs on, set out plainly. Four bold solid shapes sit in a loose two-by-two arrangement with wide gaps between them: a short wide bar as a search result, a wide flat envelope, an upright rectangle holding a solid triangle as a video, and a plain square as a social feed post. All are cool grey except the feed square, which is solid cyan. One thin white hairline runs behind them from edge to edge. Generous empty navy around, the group pushed to the lower left.",
+      "prompt": "The channels digital marketing actually runs on, set out plainly. Four bold solid shapes sit in a loose two-by-two arrangement with wide gaps between them: a short wide bar as a search result, a wide flat envelope, an upright rectangle holding a solid triangle as a video, and a plain square as a social feed post. All are cool grey except the feed square, which is solid cyan. One thin white hairline runs behind them from edge to edge. Generous empty black around, the group pushed to the lower left.",
       "rationale": "Broad pillar piece on digital marketing — a single source reaching outward is the whole subject in one mark."
     },
     {
@@ -159,7 +159,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Vēdeklī izkārtotas plakanas taisnstūra loksnes uz tumša fona, no kurām viena ir ciāna krāsā, attēlojot e-pasta kampaņas",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Six flat rectangular sheets fan out from a single point at the left, each rotated slightly more than the last, drawn as cool grey #3d5063 planes with white #ffffff hairline edges; the third sheet is solid flat cyan #03c3f8. A thin cyan line traces the arc of the fan. Composition low and wide, big empty navy above, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Six flat rectangular sheets fan out from a single point at the left, each rotated slightly more than the last, drawn as cool grey #3d5063 planes with white #ffffff hairline edges; the third sheet is solid flat cyan #03c3f8. A thin cyan line traces the arc of the fan. Composition low and wide, big empty black above, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Email marketing — a fan of identical sheets reads as sequenced sends, avoiding literal envelope or inbox chrome."
     },
     {
@@ -168,7 +168,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Tumšs motīvs ar sakrautiem plakaniem blokiem un vienu ciāna bloku, kas tiek novietots vietā, simbolizējot reklāmas kampaņas izveidi",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Four flat cool grey #3d5063 blocks of differing widths are stacked into a low column at the lower left, aligned to white #ffffff hairline guides; one flat cyan #03c3f8 block hovers just above the stack, offset, about to seat into place, a thin cyan drop-line marking its path. Wide empty navy right, asymmetric, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Four flat cool grey #3d5063 blocks of differing widths are stacked into a low column at the lower left, aligned to white #ffffff hairline guides; one flat cyan #03c3f8 block hovers just above the stack, offset, about to seat into place, a thin cyan drop-line marking its path. Wide empty black right, asymmetric, subtle grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "How-to on building a Facebook campaign — construction from parts, shown as blocks rather than a mock ad manager."
     },
     {
@@ -177,7 +177,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Reklāmas vieta rezultātu lapā un zem tās konkurējošu solījumu kolonnas, no kurām augstākā ir ciāna krāsā",
-      "prompt": "Draw only these shapes and nothing else. Across the upper left one wide solid cool grey horizontal bar stands alone as an advertising slot. Beneath it, standing on one thin white baseline, four plain solid vertical columns of clearly different heights are evenly spaced as competing bids; the second column is the tallest and is solid cyan, and one thin cyan line rises from its top edge to the underside of the bar above. Nothing else appears in the frame: no gavel, no hammer, no mallet, no scales, no panels, no cards, no stacked rows, and no interior detail of any kind inside any shape. Wide empty navy on the right, asymmetric.",
+      "prompt": "Draw only these shapes and nothing else. Across the upper left one wide solid cool grey horizontal bar stands alone as an advertising slot. Beneath it, standing on one thin white baseline, four plain solid vertical columns of clearly different heights are evenly spaced as competing bids; the second column is the tallest and is solid cyan, and one thin cyan line rises from its top edge to the underside of the bar above. Nothing else appears in the frame: no gavel, no hammer, no mallet, no scales, no panels, no cards, no stacked rows, and no interior detail of any kind inside any shape. Wide empty black on the right, asymmetric.",
       "rationale": "Search-advertising relevance piece — finding one signal in a field, without drawing a search box."
     },
     {
@@ -195,7 +195,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Vertikālu šauru kadru rinda pa izliektu ceļu ar ciāna cilpas loku uz tumša fona, attēlojot Instagram Reels",
-      "prompt": "Flat vector editorial graphic on solid near-black navy #020d1c. A row of seven tall narrow vertical rectangles marches along a gently curving path from lower left to upper right, drawn as flat cool grey #3d5063 planes with white #ffffff hairline gaps; the middle one is flat cyan #03c3f8. A large open cyan loop arc encircles the sequence at one end. Asymmetric, big empty navy lower right, subtle grain. No text, letters, numbers, logos, play buttons or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial graphic on solid pure black #000000. A row of seven tall narrow vertical rectangles marches along a gently curving path from lower left to upper right, drawn as flat cool grey #3d5063 planes with white #ffffff hairline gaps; the middle one is flat cyan #03c3f8. A large open cyan loop arc encircles the sequence at one end. Asymmetric, big empty black lower right, subtle grain. No text, letters, numbers, logos, play buttons or UI. No gradients, no glow, no 3D.",
       "rationale": "Short vertical video — a strip of portrait frames plus a loop arc says Reels without any player chrome."
     },
     {
@@ -204,7 +204,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Sociālo tīklu ieraksta reklāma ar profila rindu, attēla kvadrātu un ciāna aicinājuma pogu",
-      "prompt": "One advert inside a social feed, seen close up. Right of centre a large solid cool grey square stands as the post image, cropped by the right edge of the frame. Directly above it a small solid cool grey circle and one short solid cool grey bar form the account row. Directly beneath the square, one solid cyan horizontal block spans its full width as the call-to-action button, and beneath that two short cool grey bars. No white anywhere in the picture. Generous empty navy on the left, asymmetric.",
+      "prompt": "One advert inside a social feed, seen close up. Right of centre a large solid cool grey square stands as the post image, cropped by the right edge of the frame. Directly above it a small solid cool grey circle and one short solid cool grey bar form the account row. Directly beneath the square, one solid cyan horizontal block spans its full width as the call-to-action button, and beneath that two short cool grey bars. No white anywhere in the picture. Generous empty black on the left, asymmetric.",
       "rationale": "\"Where do I start?\" article — an origin point and a stepped route is literally the question answered."
     },
     {
@@ -213,7 +213,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Divi spoguļoti paneļi, kurus šķir plāna vertikāla līnija, ar ciāna apli uz robežas, attēlojot reklāmas tekstu A/B testu",
-      "prompt": "Flat vector editorial composition on solid near-black navy #020d1c. Two mirrored rectangular panels sit side by side, split by one crisp vertical white #ffffff hairline: the left panel a flat cool grey #3d5063 plane, the right an empty navy panel outlined in flat cyan #03c3f8. A single flat cyan circle straddles the divide, half over each side. Off-centre, wide empty navy margin above, subtle film grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial composition on solid pure black #000000. Two mirrored rectangular panels sit side by side, split by one crisp vertical white #ffffff hairline: the left panel a flat cool grey #3d5063 plane, the right an empty black panel outlined in flat cyan #03c3f8. A single flat cyan circle straddles the divide, half over each side. Off-centre, wide empty black margin above, subtle film grain. No text, letters, numbers, logos or UI. No gradients, no glow, no 3D.",
       "rationale": "Copy guide whose spine is A/B testing — a mirrored split panel is the test made graphic."
     },
     {
@@ -222,7 +222,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Pārklājas plakans ciāna aplis, pelēks taisnstūris un balts loks ar drukas atzīmēm stūros uz tumša fona",
-      "prompt": "Flat vector editorial collage on solid near-black navy #020d1c. Three simple shapes overlap off-centre — a flat cyan #03c3f8 circle, a cool grey #3d5063 rectangle rotated a few degrees, and a broad white #ffffff open arc — layered like a composition being assembled; thin white registration and crop marks sit at the frame corners. Flat, graphic, deliberate empty navy at lower left, subtle film grain. No text, letters, numbers, logos, cursors, panels or UI. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial collage on solid pure black #000000. Three simple shapes overlap off-centre — a flat cyan #03c3f8 circle, a cool grey #3d5063 rectangle rotated a few degrees, and a broad white #ffffff open arc — layered like a composition being assembled; thin white registration and crop marks sit at the frame corners. Flat, graphic, deliberate empty black at lower left, subtle film grain. No text, letters, numbers, logos, cursors, panels or UI. No gradients, no glow, no 3D.",
       "rationale": "Design-without-a-designer piece — layered shapes with print marks says composition, not a screenshot of the app."
     },
     {
@@ -240,7 +240,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Septiņas dažādas ģeometriskas figūras vienā rindā uz tumša fona, viena no tām gaišzila",
-      "prompt": "Flat vector editorial illustration on a solid near-black navy #020d1c background: seven distinct small geometric tokens — a circle, a half-arc, a notched bar, a triangle, a cross, a thin ring and a stepped block — aligned in one precise horizontal row on an invisible rail, all cool grey and white except a single token filled flat cyan #03c3f8. Vast negative space above, asymmetric, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
+      "prompt": "Flat vector editorial illustration on a solid pure black #000000 background: seven distinct small geometric tokens — a circle, a half-arc, a notched bar, a triangle, a cross, a thin ring and a stepped block — aligned in one precise horizontal row on an invisible rail, all cool grey and white except a single token filled flat cyan #03c3f8. Vast negative space above, asymmetric, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
       "rationale": "A listicle of seven tools reads as a row of seven distinct, countable marks."
     },
     {
@@ -249,7 +249,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Cilvēka profils sānskatā ar zilu punktu un līniju tīklu, kas izplešas no galvas",
-      "prompt": "High-contrast cut-out photograph of a person's head in strict profile, desaturated cool greys with hard cut edges, placed low-left on a solid near-black navy #020d1c field; from the temple a flat lattice of thin cyan #03c3f8 hairlines and small dots fans out toward the upper right, one node a filled cyan circle. Bold negative space, asymmetric, subtle film grain. Strictly flat graphics, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
+      "prompt": "High-contrast cut-out photograph of a person's head in strict profile, desaturated cool greys with hard cut edges, placed low-left on a solid pure black #000000 field; from the temple a flat lattice of thin cyan #03c3f8 hairlines and small dots fans out toward the upper right, one node a filled cyan circle. Bold negative space, asymmetric, subtle film grain. Strictly flat graphics, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
       "rationale": "The post explains AI applied to marketing work — machine reasoning attached to a human decision-maker."
     },
     {
@@ -258,7 +258,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Ievades lauks ar ciāna līniju, kas ved uz trim izveidotām lapām, attēlojot mākslīgā intelekta darbu",
-      "prompt": "A request going in, finished work coming out. Low and left, one long solid cool grey horizontal bar stands as an input field with a single small solid cyan square at its right end. From that square one flat cyan line rises to the right and fans into three solid rectangular sheets of the same size, staggered like work being produced: two cool grey and the middle one solid cyan. Vast empty navy above the fan, asymmetric.",
+      "prompt": "A request going in, finished work coming out. Low and left, one long solid cool grey horizontal bar stands as an input field with a single small solid cyan square at its right end. From that square one flat cyan line rises to the right and fans into three solid rectangular sheets of the same size, staggered like work being produced: two cool grey and the middle one solid cyan. Vast empty black above the fan, asymmetric.",
       "rationale": "'Friend or threat' is a dichotomy — one form cleanly split into two mismatched halves."
     },
     {
@@ -267,7 +267,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Izkaisīti pelēki punkti saplūst caur zilu gredzenu un iznāk kā trīs sakārtotas svītras",
-      "prompt": "Flat vector data motif on a solid near-black navy #020d1c background: a scattered cloud of small cool-grey dots on the left converges through a narrow flat cyan #03c3f8 aperture ring at the centre and emerges on the right as three neat parallel white bars of increasing length. Thin hairline guides, generous empty space, asymmetric balance, subtle film grain. Strictly flat graphic style, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
+      "prompt": "Flat vector data motif on a solid pure black #000000 background: a scattered cloud of small cool-grey dots on the left converges through a narrow flat cyan #03c3f8 aperture ring at the centre and emerges on the right as three neat parallel white bars of increasing length. Thin hairline guides, generous empty space, asymmetric balance, subtle film grain. Strictly flat graphic style, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
       "rationale": "An agency turns scattered effort into ordered, growing sales — disorder funnelled into structure."
     },
     {
@@ -276,7 +276,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Pieci kāpņu bloki ar zilu augšējo pakāpienu un sēdoša cilvēka siluetu pie apakšējā",
-      "prompt": "Editorial flat illustration on solid near-black navy #020d1c: a rising staircase of five plain rectangular blocks in cool greys seen straight on from the side, the topmost riser filled flat cyan #03c3f8; at the lowest step sits a small high-contrast cut-out photograph of a person with a laptop, desaturated and hard-edged. Wide negative space above and left, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
+      "prompt": "Editorial flat illustration on solid pure black #000000: a rising staircase of five plain rectangular blocks in cool greys seen straight on from the side, the topmost riser filled flat cyan #03c3f8; at the lowest step sits a small high-contrast cut-out photograph of a person with a laptop, desaturated and hard-edged. Wide negative space above and left, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
       "rationale": "A step-by-step Facebook-ads course is literally a climb from beginner to competent."
     },
     {
@@ -285,7 +285,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Zila līnija ar četriem atzīmju punktiem, kas vijas pāri smalkam pelēkam režģim",
-      "prompt": "Flat engineered blueprint motif on solid brand navy #00152c: a faint cool-grey square grid occupying only the lower right of the frame, with one flat cyan #03c3f8 polyline routed across it, changing direction through four small circular waypoint markers, one of them filled white. Large empty navy field at upper left, 1px hairlines, restrained and technical, subtle film grain. Entirely flat vector, no gradients, no glow, no 3D, no text, letters, numbers, labels or logos.",
+      "prompt": "Flat engineered blueprint motif on solid brand navy #00152c: a faint cool-grey square grid occupying only the lower right of the frame, with one flat cyan #03c3f8 polyline routed across it, changing direction through four small circular waypoint markers, one of them filled white. Large empty black field at upper left, 1px hairlines, restrained and technical, subtle film grain. Entirely flat vector, no gradients, no glow, no 3D, no text, letters, numbers, labels or logos.",
       "rationale": "A marketing plan is a plotted route with defined waypoints, drawn on a plan sheet."
     },
     {
@@ -294,7 +294,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Koncentriski pelēki gredzeni ar platu zilu loku, kas šķērso to centru",
-      "prompt": "Flat abstract composition on a solid near-black navy #020d1c background: four thin concentric cool-grey rings placed far off-centre toward the right edge, and one wide flat cyan #03c3f8 arc sweeping across them like a single compass stroke, terminating in a small solid cyan dot inside the innermost ring. Immense negative space at left, asymmetric, quiet and engineered, subtle film grain. Purely flat vector, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
+      "prompt": "Flat abstract composition on a solid pure black #000000 background: four thin concentric cool-grey rings placed far off-centre toward the right edge, and one wide flat cyan #03c3f8 arc sweeping across them like a single compass stroke, terminating in a small solid cyan dot inside the innermost ring. Immense negative space at left, asymmetric, quiet and engineered, subtle film grain. Purely flat vector, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
       "rationale": "Strategy development is a deliberate arc drawn toward a defined target."
     },
     {
@@ -303,7 +303,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Trīs vertikālas tukšu paneļu kolonnas dažādos augstumos, viens panelis gaišzils",
-      "prompt": "Flat editorial graphic on solid near-black navy #020d1c: three vertical columns of blank rounded rectangles stacked one above another, the columns staggered at different heights, every panel featureless cool grey except one filled flat cyan #03c3f8; a single thin white hairline crosses all three columns horizontally. Deep empty navy at the top, asymmetric, subtle film grain. Completely flat, no gradients, no glow, no 3D, no text, letters, numbers, icons, avatars or interface chrome.",
+      "prompt": "Flat editorial graphic on solid pure black #000000: three vertical columns of blank rounded rectangles stacked one above another, the columns staggered at different heights, every panel featureless cool grey except one filled flat cyan #03c3f8; a single thin white hairline crosses all three columns horizontally. Deep empty black at the top, asymmetric, subtle film grain. Completely flat, no gradients, no glow, no 3D, no text, letters, numbers, icons, avatars or interface chrome.",
       "rationale": "Meta's ad surfaces are parallel feeds — stacked blank placements, one of them bought."
     },
     {
@@ -312,7 +312,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Viena figūra ar mazu paneli pa kreisi un trīs figūras ar kopīgu paneli pa labi, attēlojot izvēli starp darīt pašam un aģentūru",
-      "prompt": "The choice between doing it yourself and handing it to a team. On the left one simple flat cool grey human silhouette stands alone beside a single small solid cool grey panel. Separated by generous empty navy, on the right three identical flat cool grey silhouettes stand shoulder to shoulder behind one wide solid cool grey panel that carries a single solid cyan rectangle. Every figure is built from plain geometric shapes with no facial features and no interior detail. Asymmetric, weight to the right.",
+      "prompt": "The choice between doing it yourself and handing it to a team. On the left one simple flat cool grey human silhouette stands alone beside a single small solid cool grey panel. Separated by generous empty black, on the right three identical flat cool grey silhouettes stand shoulder to shoulder behind one wide solid cool grey panel that carries a single solid cyan rectangle. Every figure is built from plain geometric shapes with no facial features and no interior detail. Asymmetric, weight to the right.",
       "rationale": "Agency services are a fanned set of offerings driven by one segmented mechanism."
     },
     {
@@ -321,7 +321,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Trīs reiz trīs režģis ar dažādām ģeometriskām zīmēm, viena rūtiņa gaišzila",
-      "prompt": "Flat editorial grid on a solid near-black navy #020d1c background: a precise three-by-three matrix of square tiles, each containing one different simple geometric mark — dot, bar, arc, triangle, cross, ring, chevron, filled square, diagonal slash — all cool grey and white except a single tile flooded flat cyan #03c3f8. Thin hairline separators, wide empty navy margin around the grid, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
+      "prompt": "Flat editorial grid on a solid pure black #000000 background: a precise three-by-three matrix of square tiles, each containing one different simple geometric mark — dot, bar, arc, triangle, cross, ring, chevron, filled square, diagonal slash — all cool grey and white except a single tile flooded flat cyan #03c3f8. Thin hairline separators, wide empty black margin around the grid, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
       "rationale": "Choosing among advertising types is a taxonomy with exactly one selection made."
     },
     {
@@ -330,7 +330,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Pieci tukši lapas formas elementi krīt pa diagonāli, tos savieno zila izliekta līnija",
-      "prompt": "Flat vector motif on solid near-black navy #020d1c: five plain blank cards cascading diagonally down the frame like falling sheets, cool grey with crisp white edges and completely featureless surfaces, one card filled flat cyan #03c3f8; a single continuous thin cyan curve hooks through all five and catches them. Generous empty navy at the upper left, asymmetric, subtle film grain. Entirely flat, no gradients, no glow, no 3D, no text, letters, numbers, marks or logos.",
+      "prompt": "Flat vector motif on solid pure black #000000: five plain blank cards cascading diagonally down the frame like falling sheets, cool grey with crisp white edges and completely featureless surfaces, one card filled flat cyan #03c3f8; a single continuous thin cyan curve hooks through all five and catches them. Generous empty black at the upper left, asymmetric, subtle film grain. Entirely flat, no gradients, no glow, no 3D, no text, letters, numbers, marks or logos.",
       "rationale": "Content marketing is a sequence of pieces held together by one hook."
     },
     {
@@ -339,7 +339,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Astoņas horizontālas svītras ar sarūkošu platumu, augšējā gaišzila",
-      "prompt": "Flat editorial graphic on solid brand navy #00152c: eight blank horizontal slabs stacked vertically with even gaps, each slightly narrower than the one above it, all featureless cool grey except the topmost slab which is flat cyan #03c3f8; a thin cyan circle outline overlaps the top slab at its left end. Wide empty navy to the right, subtle film grain, restrained and engineered. Strictly flat vector, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
+      "prompt": "Flat editorial graphic on solid brand navy #00152c: eight blank horizontal slabs stacked vertically with even gaps, each slightly narrower than the one above it, all featureless cool grey except the topmost slab which is flat cyan #03c3f8; a thin cyan circle outline overlaps the top slab at its left end. Wide empty black to the right, subtle film grain, restrained and engineered. Strictly flat vector, no gradients, no glow, no 3D, no text, letters, numbers or logos.",
       "rationale": "SEO is about occupying the top of a descending stack of results."
     },
     {
@@ -348,7 +348,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Blīvs pelēku punktu izkārtojums ar zilām lokveida līnijām, kas staro no viena mezgla",
-      "prompt": "Flat abstract network on a solid near-black navy #020d1c background: a dense constellation of small cool-grey dots spread across the lower half of the frame, with five thin flat cyan #03c3f8 arcs radiating outward from one larger solid cyan node placed off-centre at the lower left, reaching distant dots. Vast empty navy above, asymmetric, quiet and engineered, subtle film grain. Completely flat vector, no gradients, no glow, no bloom, no 3D, no text, letters, numbers or logos.",
+      "prompt": "Flat abstract network on a solid pure black #000000 background: a dense constellation of small cool-grey dots spread across the lower half of the frame, with five thin flat cyan #03c3f8 arcs radiating outward from one larger solid cyan node placed off-centre at the lower left, reaching distant dots. Vast empty black above, asymmetric, quiet and engineered, subtle film grain. Completely flat vector, no gradients, no glow, no bloom, no 3D, no text, letters, numbers or logos.",
       "rationale": "Social networks are reach — one node touching many across a crowd."
     },
     {
@@ -357,7 +357,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Trīs šauri vertikāli kadri, vidējais gaišzils ar cilvēka siluetu kustībā",
-      "prompt": "Flat editorial composition on solid near-black navy #020d1c: three tall narrow portrait-format rectangles staggered side by side at different heights, the outer two just thin cool-grey outlines, the middle one flooded flat cyan #03c3f8 and holding a high-contrast cut-out photographic silhouette of a person mid-movement rendered in near-black navy. Two thin cyan arcs sweep past suggesting motion. Big negative space, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface elements.",
+      "prompt": "Flat editorial composition on solid pure black #000000: three tall narrow portrait-format rectangles staggered side by side at different heights, the outer two just thin cool-grey outlines, the middle one flooded flat cyan #03c3f8 and holding a high-contrast cut-out photographic silhouette of a person mid-movement rendered in near-black navy. Two thin cyan arcs sweep past suggesting motion. Big negative space, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface elements.",
       "rationale": "Short vertical video is the format itself — a 9:16 frame with a moving body in it."
     },
     {
@@ -375,7 +375,7 @@
       "placement": "Full-width editorial band inserted between the closing tag of section.sec--hero (right below the .logo-strip) and the '01 Pakalpojumi' section — the first visual the page shows after the stats panel and client logos.",
       "aspect": "landscape",
       "alt": "Abstrakta ilustrācija ar augšupejošu līniju un vienu izceltu punktu uz horizontālām atzīmju līnijām.",
-      "prompt": "Flat vector editorial banner on a solid near-black navy #020d1c field: one thin white ascending polyline steps across the right two-thirds, resting on three 1px cool-grey #8ba3bd horizontal rules; a single node is marked by a small solid cyan #03c3f8 disc with a slim cyan vertical drop line beneath it. Vast untouched navy fills the left third. Entirely flat colour, subtle film grain, no gradients, no glow, no 3D, no shadows, no text, letters, numbers, logos or interface elements.",
+      "prompt": "Flat vector editorial banner on a solid pure black #000000 field: one thin white ascending polyline steps across the right two-thirds, resting on three 1px cool-grey #8ba3bd horizontal rules; a single node is marked by a small solid cyan #03c3f8 disc with a slim cyan vertical drop line beneath it. Vast untouched navy fills the left third. Entirely flat colour, subtle film grain, no gradients, no glow, no 3D, no shadows, no text, letters, numbers, logos or interface elements.",
       "rationale": "The homepage opens with stats and grey client logos and then runs six text-only sections; it needs one strong image immediately under the hero to stop reading as a generic template."
     },
     {
@@ -393,7 +393,7 @@
       "placement": "Full-width band directly beneath the .page-hero section, above section '01 Meta reklāma' — which keeps its existing Meta certification badge image in the two-column row.",
       "aspect": "landscape",
       "alt": "Koncentriski apļi, kas sašaurinās ap vienu izceltu zilu punktu.",
-      "prompt": "Flat vector diagram on solid #020d1c navy: four widely spaced concentric thin white rings sit off-centre to the right, tightening around one small solid cyan #03c3f8 dot; a scattered field of tiny cool-grey #8ba3bd dots lies outside the outermost ring and thins toward the empty left third. A single straight cyan hairline enters from the frame edge and stops at the centre dot. Purely flat, no gradients, no glow, no depth, no crosshair, no text, numbers, letters or logos.",
+      "prompt": "Flat vector diagram on solid #000000 navy: four widely spaced concentric thin white rings sit off-centre to the right, tightening around one small solid cyan #03c3f8 dot; a scattered field of tiny cool-grey #8ba3bd dots lies outside the outermost ring and thins toward the empty left third. A single straight cyan hairline enters from the frame edge and stops at the centre dot. Purely flat, no gradients, no glow, no depth, no crosshair, no text, numbers, letters or logos.",
       "rationale": "The page's core promise is precise audience targeting, and its only current image is a certification badge — the hero has no visual at all."
     },
     {
@@ -411,7 +411,7 @@
       "placement": "Full-width band directly beneath the .page-hero section, above section '01 Pakalpojums'. The only added image on this page — actor portraits and all video embeds below stay untouched.",
       "aspect": "landscape",
       "alt": "Trīs dažādu proporciju kadru rāmji ar plānu mērjoslu apakšā.",
-      "prompt": "Flat vector arrangement of three empty frame outlines in different proportions on solid #020d1c navy — a tall vertical rectangle, a square, and a wide horizontal one — overlapping slightly at their corners; one is filled solid cyan #03c3f8 while the others are 1px white outlines. A thin cool-grey #8ba3bd horizontal rule runs beneath them carrying small evenly spaced tick marks. Large empty navy at the right, faint grain. No gradients, no glow, no play buttons, no interface chrome, no text, numbers or logos.",
+      "prompt": "Flat vector arrangement of three empty frame outlines in different proportions on solid #000000 navy — a tall vertical rectangle, a square, and a wide horizontal one — overlapping slightly at their corners; one is filled solid cyan #03c3f8 while the others are 1px white outlines. A thin cool-grey #8ba3bd horizontal rule runs beneath them carrying small evenly spaced tick marks. Large empty black at the right, faint grain. No gradients, no glow, no play buttons, no interface chrome, no text, numbers or logos.",
       "rationale": "Page already has real actor photos and eight video embeds, so it needs exactly one hero-level graphic — the vertical/horizontal format split its own copy names."
     },
     {
@@ -420,7 +420,7 @@
       "placement": "Full-width band directly beneath the .page-hero section, above section '01 Kāpēc tas ir svarīgi'.",
       "aspect": "landscape",
       "alt": "Zils aplis ar četrām plānām orbītām, uz katras viens neliels punkts.",
-      "prompt": "Flat vector orbit motif on solid #020d1c navy: one solid cyan #03c3f8 circle sits left of centre, encircled by four thin white elliptical paths at differing tilts, each carrying a single small cool-grey #8ba3bd dot at a different point of its loop. The outermost ellipse runs off the right edge of the frame. Sparse, asymmetric, with large areas of untouched navy. Flat colour only, no gradients, no glow, no 3D spheres, no planets, no text, letters, numbers or logos.",
+      "prompt": "Flat vector orbit motif on solid #000000 navy: one solid cyan #03c3f8 circle sits left of centre, encircled by four thin white elliptical paths at differing tilts, each carrying a single small cool-grey #8ba3bd dot at a different point of its loop. The outermost ellipse runs off the right edge of the frame. Sparse, asymmetric, with large areas of untouched navy. Flat colour only, no gradients, no glow, no 3D spheres, no planets, no text, letters, numbers or logos.",
       "rationale": "This page has no imagery whatsoever, and multi-channel presence (Facebook, Instagram, TikTok, LinkedIn) can be shown as orbits without using any platform logo."
     },
     {
@@ -438,7 +438,7 @@
       "placement": "Right column of the .row.cols-2 in section 01 (Situācija), beside the tick-list of repetitive tasks.",
       "aspect": "landscape",
       "alt": "Plānas līnijas, kas savieno četrus taisnstūrus vienā nepārtrauktā plūsmā.",
-      "prompt": "Flat vector editorial diagram on a solid near-black navy #020d1c background: four plain rectangular outline blocks of equal size arranged left to right at slightly different heights, joined by one continuous thin connecting line that threads through all four and continues off the right edge. Three blocks are outlined in cool grey #8ba3bd; exactly one block is filled solid cyan #03c3f8. Two small cyan dots sit on the connecting line between blocks, suggesting items in transit. Generous negative space above and below, strictly geometric, subtle film grain."
+      "prompt": "Flat vector editorial diagram on a solid pure black #000000 background: four plain rectangular outline blocks of equal size arranged left to right at slightly different heights, joined by one continuous thin connecting line that threads through all four and continues off the right edge. Three blocks are outlined in cool grey #8ba3bd; exactly one block is filled solid cyan #03c3f8. Two small cyan dots sit on the connecting line between blocks, suggesting items in transit. Generous negative space above and below, strictly geometric, subtle film grain."
     },
     {
       "id": "cover-marketinga-automatizacija-ar-ko-sakt",
@@ -446,7 +446,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Plāna līnija, kas iet caur trim taisnstūriem un pārtop vienā nepārtrauktā ceļā.",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. A single continuous thin cool-grey #8ba3bd line enters from the left, loops back on itself three times in tight repeated coils in the left half, then straightens out into one clean horizontal line across the right half and exits the frame. One small cyan #03c3f8 square sits exactly at the point where the coiling stops and the straight line begins. Wide empty margins, strictly geometric, subtle film grain."
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. A single continuous thin cool-grey #8ba3bd line enters from the left, loops back on itself three times in tight repeated coils in the left half, then straightens out into one clean horizontal line across the right half and exits the frame. One small cyan #03c3f8 square sits exactly at the point where the coiling stops and the straight line begins. Wide empty margins, strictly geometric, subtle film grain."
     },
     {
       "id": "cover-ai-saturs-bez-zimola-balss-zaudesanas",
@@ -454,7 +454,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Vairāki vienādi pelēki taisnstūri un viens atšķirīgs ciāns taisnstūris.",
-      "prompt": "Flat vector editorial composition on solid near-black navy #020d1c. Nine identical cool-grey #8ba3bd rectangles of the same size arranged in a loose three-by-three grid, all perfectly aligned and evenly spaced. One single rectangle, off-centre, is filled solid cyan #03c3f8 and is rotated a few degrees out of alignment with the rest. Generous negative space around the whole grid, strictly geometric, subtle film grain."
+      "prompt": "Flat vector editorial composition on solid pure black #000000. Nine identical cool-grey #8ba3bd rectangles of the same size arranged in a loose three-by-three grid, all perfectly aligned and evenly spaced. One single rectangle, off-centre, is filled solid cyan #03c3f8 and is rotated a few degrees out of alignment with the rest. Generous negative space around the whole grid, strictly geometric, subtle film grain."
     },
     {
       "id": "info-automatizacija-tris-vietas",
@@ -568,7 +568,7 @@
       "aspect": "landscape",
       "alt": "Infografika no izgrieztām papīra formām: piecas biežākās Facebook reklāmu kļūdas",
       "rationale": "The post is a numbered list of five named mistakes - the clearest possible fit for a five-item infographic.",
-      "prompt": "Headline: «Piecas biežākās Facebook reklāmu kļūdas». FIVE items in one row. «01» «Poga zem ieraksta» «Viens variants, nav mērīšanas» - emblem: a pale grey post panel with one wide navy button bar beneath it and a small cyan cross over the button. «02» «Nepareizs mērķis» «Iesaiste, kad vajag pircējus» - emblem: a navy heart shape beside an empty navy shopping bag, the heart cut from cyan paper. «03» «Tikai pikselis» «Daļa pirkumu nenonāk līdz Meta» - emblem: a pale grey browser panel with a navy arrow leaving it that breaks into a gap before a cyan square. «04» «Piecas šauras auditorijas» «Sadalīts budžets» - emblem: five narrow navy columns of unequal height crowded together, one cut from cyan paper. «05» «Viens materiāls» «Auditorija to jau ir redzējusi» - emblem: one navy image frame repeated as five faint stacked copies behind it, the front one cyan."
+      "prompt": "Headline: «Piecas biežākās Facebook reklāmu kļūdas». FIVE items in one row. «01» «Poga zem ieraksta» «Viens variants, nav mērīšanas» - emblem: a pale grey post panel with one wide navy button bar beneath it and a small cyan cross over the button. «02» «Nepareizs mērķis» «Iesaiste, kad vajag pircējus» - emblem: a navy heart shape beside an empty black shopping bag, the heart cut from cyan paper. «03» «Tikai pikselis» «Daļa pirkumu nenonāk līdz Meta» - emblem: a pale grey browser panel with a navy arrow leaving it that breaks into a gap before a cyan square. «04» «Piecas šauras auditorijas» «Sadalīts budžets» - emblem: five narrow navy columns of unequal height crowded together, one cut from cyan paper. «05» «Viens materiāls» «Auditorija to jau ir redzējusi» - emblem: one navy image frame repeated as five faint stacked copies behind it, the front one cyan."
     },
     {
       "id": "info-reklamas-teksta-solis",
@@ -891,7 +891,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Mājaslapa ar ciāna pogu un līnija, kas ved uz augošām joslām, attēlojot konversiju uzskaiti",
-      "prompt": "A click on a page becoming a recorded number. Left of centre one tall solid cool grey slab stands as a web page, with a single solid cyan rectangle low on it as the button. From that button one flat cyan line runs right and slightly down to a small group of four solid cool grey vertical bars of rising height standing on a thin white baseline, the tallest of them solid cyan - the measurement that arrives afterwards. Wide empty navy above, asymmetric.",
+      "prompt": "A click on a page becoming a recorded number. Left of centre one tall solid cool grey slab stands as a web page, with a single solid cyan rectangle low on it as the button. From that button one flat cyan line runs right and slightly down to a small group of four solid cool grey vertical bars of rising height standing on a thin white baseline, the tallest of them solid cyan - the measurement that arrives afterwards. Wide empty black above, asymmetric.",
       "rationale": "Conversion tracking explainer - the signal that leaves the site, loses part of itself on the way, and arrives incomplete."
     },
     {
@@ -918,7 +918,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Kampaņas struktūra: ciāna bloks augšā, zem tā reklāmu grupas un atsevišķi sludinājumi",
-      "prompt": "A first campaign seen as its structure. Near the top left one solid cyan rectangle stands as the campaign. Two thin white lines drop from it to two solid cool grey rectangles side by side beneath, the ad groups, and from each of those two shorter white lines drop to two smaller solid cool grey blocks, the individual adverts - four evenly spaced blocks along the bottom row. Everything cool grey except the one cyan rectangle at the top. Wide empty navy on the right, asymmetric.",
+      "prompt": "A first campaign seen as its structure. Near the top left one solid cyan rectangle stands as the campaign. Two thin white lines drop from it to two solid cool grey rectangles side by side beneath, the ad groups, and from each of those two shorter white lines drop to two smaller solid cool grey blocks, the individual adverts - four evenly spaced blocks along the bottom row. Everything cool grey except the one cyan rectangle at the top. Wide empty black on the right, asymmetric.",
       "rationale": "First Google Ads campaign - the paid placement sitting above the organic rows, with nothing else in the frame."
     },
     {
@@ -945,7 +945,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Ciāna atrašanās vietas punkts virs trīs baltām sarakstu līnijām, attēlojot vietējo meklēšanas rezultātu",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Slightly left of centre, one solid cyan #03c3f8 map pin shape, drawn as a simple flat teardrop with a small navy dot at its centre, sits above three flat cool grey #55697e horizontal bars of decreasing length stacked with wide spacing. A single thin white #ffffff hairline runs horizontally behind the pin, edge to edge. Generous empty navy to the right. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Slightly left of centre, one solid cyan #03c3f8 map pin shape, drawn as a simple flat teardrop with a small navy dot at its centre, sits above three flat cool grey #55697e horizontal bars of decreasing length stacked with wide spacing. A single thin white #ffffff hairline runs horizontally behind the pin, edge to edge. Generous empty black to the right. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
       "rationale": "Local search - one pin standing above the ordinary result rows, which is exactly what the map pack is."
     },
     {
@@ -972,7 +972,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Balta lapas kontūra ar vienu ciāna pogas bloku un šauru bultu, kas ienāk no malas, attēlojot apmeklētāju, kas nonāk galamērķa lapā",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Right of centre, a tall open rectangle drawn in one thin white #ffffff hairline stands as an empty page; inside it, near the lower third, one solid cyan #03c3f8 horizontal block sits alone as a button, and two short cool grey #55697e bars sit above it. From the left edge, a single flat cyan line runs in and stops just short of the rectangle without touching it. Vast empty navy on the left. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Right of centre, a tall open rectangle drawn in one thin white #ffffff hairline stands as an empty page; inside it, near the lower third, one solid cyan #03c3f8 horizontal block sits alone as a button, and two short cool grey #55697e bars sit above it. From the left edge, a single flat cyan line runs in and stops just short of the rectangle without touching it. Vast empty black on the left. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
       "rationale": "The gap between the traffic arriving and the page converting - the line reaches the page but does not connect."
     },
     {
@@ -999,7 +999,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Balta vertikāla kadra kontūra ar ciāna joslu augšdaļā, attēlojot vertikālu reklāmas video",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Left of centre, one tall narrow vertical rectangle drawn in a single thin white #ffffff hairline stands upright as a phone-shaped frame, cropped by the bottom edge of the image. Across its upper third runs one solid cyan #03c3f8 horizontal band. To its right, three flat cool grey #55697e horizontal bars of decreasing length sit at the lower left, well separated. Vast empty navy across the right half. Asymmetric, subtle film grain. No text, letters, numbers, logos or camera or UI iconography. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Left of centre, one tall narrow vertical rectangle drawn in a single thin white #ffffff hairline stands upright as a phone-shaped frame, cropped by the bottom edge of the image. Across its upper third runs one solid cyan #03c3f8 horizontal band. To its right, three flat cool grey #55697e horizontal bars of decreasing length sit at the lower left, well separated. Vast empty black across the right half. Asymmetric, subtle film grain. No text, letters, numbers, logos or camera or UI iconography. No gradients, no glow, no 3D.",
       "rationale": "Vertical video - the tall frame cropped by the edge, with the first seconds marked as the only band that carries colour."
     },
     {
@@ -1026,7 +1026,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Kontaktu saraksts un ciāna līnija, kas ved uz reklāmas kartīti, attēlojot atkārtotu uzrunu tiem, kas uzņēmumu jau pazīst",
-      "prompt": "The people who already know the business, reached a second time. Left of centre a column of five bold solid cool grey horizontal bars stacked with even gaps, standing for an existing customer list. From the middle bar one flat cyan line runs to the right, curves once, and ends at a single solid cool grey square standing alone as an advert, with one narrow solid cyan bar across its lower edge as the button. Nothing else in the frame. Wide empty navy above, asymmetric, weight low and left.",
+      "prompt": "The people who already know the business, reached a second time. Left of centre a column of five bold solid cool grey horizontal bars stacked with even gaps, standing for an existing customer list. From the middle bar one flat cyan line runs to the right, curves once, and ends at a single solid cool grey square standing alone as an advert, with one narrow solid cyan bar across its lower edge as the button. Nothing else in the frame. Wide empty black above, asymmetric, weight low and left.",
       "rationale": "Retargeting - the path that goes out and comes back to the same person, while everyone outside the loop is left alone."
     },
     {
@@ -1053,7 +1053,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Balta meklēšanas rinda ar vienu ciāna vārdu bloku starp pelēkiem, attēlojot atslēgvārdu izvēli",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. Across the middle sits a long horizontal row of flat cool grey #55697e rectangular blocks of varying widths, evenly spaced, running off both edges of the frame like words in a line. One block, left of centre, is solid cyan #03c3f8 and slightly taller than the rest. A single thin white #ffffff hairline runs beneath the whole row. Generous empty navy above and below. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. Across the middle sits a long horizontal row of flat cool grey #55697e rectangular blocks of varying widths, evenly spaced, running off both edges of the frame like words in a line. One block, left of centre, is solid cyan #03c3f8 and slightly taller than the rest. A single thin white #ffffff hairline runs beneath the whole row. Generous empty black above and below. Asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
       "rationale": "Keyword research - one term picked out of a line of many, without resorting to a magnifying glass."
     },
     {
@@ -1080,7 +1080,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Neliela ciāna kvadrātu grupa plašā tukšā laukā, attēlojot šauru B2B tirgu",
-      "prompt": "Flat vector editorial illustration on solid near-black navy #020d1c. In the lower left third, a small tight cluster of about nine flat squares sits close together: eight in cool grey #55697e and one solid cyan #03c3f8. A single thin white #ffffff hairline runs horizontally beneath the cluster and continues to the right edge, where nothing else appears. The upper two thirds of the frame are empty navy. Strongly asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
+      "prompt": "Flat vector editorial illustration on solid pure black #000000. In the lower left third, a small tight cluster of about nine flat squares sits close together: eight in cool grey #55697e and one solid cyan #03c3f8. A single thin white #ffffff hairline runs horizontally beneath the cluster and continues to the right edge, where nothing else appears. The upper two thirds of the frame are empty black. Strongly asymmetric, subtle film grain. No text, letters, numbers, logos or UI chrome. No gradients, no glow, no 3D.",
       "rationale": "A narrow B2B market - a countable handful of prospects in a very large empty field, which is the whole premise of the article."
     },
     {
@@ -1107,7 +1107,7 @@
       "placement": "post cover (front matter image)",
       "aspect": "landscape",
       "alt": "Trīs savienoti taisnstūri uz tumša fona, pa kuriem no viena uz otru pāriet gaišzila līnija",
-      "prompt": "Flat vector editorial illustration on a solid near-black navy #020d1c background: three plain rectangular nodes of different widths arranged left to right on an invisible horizontal rail, joined by a single continuous thin connecting line that runs through all three, the line filled flat cyan #03c3f8 while every node stays cool grey and white. One small notch on the middle node suggests a checkpoint. Vast negative space above, asymmetric composition, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
+      "prompt": "Flat vector editorial illustration on a solid pure black #000000 background: three plain rectangular nodes of different widths arranged left to right on an invisible horizontal rail, joined by a single continuous thin connecting line that runs through all three, the line filled flat cyan #03c3f8 while every node stays cool grey and white. One small notch on the middle node suggests a checkpoint. Vast negative space above, asymmetric composition, subtle film grain. Absolutely flat, no gradients, no glow, no 3D, no text, letters, numbers, logos or interface chrome.",
       "rationale": "An automation is a chain that passes work from step to step; the single cyan line is the work moving, the notch is the human checkpoint."
     },
     {
@@ -1116,7 +1116,7 @@
       "placement": "Post cover: blog index card and og:image.",
       "aspect": "landscape",
       "alt": "Budžeta kolonnas, kas dalās starp klikšķiem un vienu klientu",
-      "prompt": "A budget being spent, not a search page. On the left one tall solid cool-grey column standing for the monthly budget. From its base, four solid horizontal bars of decreasing length step down and to the right, standing for the money splitting across clicks, each one shorter than the last. At the end of the shortest bar sits a single small solid cyan square: the one click that became a customer. Above the group, three small cool-grey squares in a row, evenly spaced. Objects drawn large and whole, filling the middle of the frame with a modest dark margin on all sides; nothing cropped by an edge. Every corner square; no rounded corners, no circles. Flat colour blocking only: no gradients, no glow, no 3D, no shadows, no outlines. Cool grey #8ba3bd and off-white #f2f5f8 on dark navy #020d1c. Cyan #03c3f8 on ONE small element only, well under five percent of the frame. No search field, no result list, no text, letters, numbers or words anywhere. Objects only: no people, no hands, no faces, no logos."
+      "prompt": "A budget being spent, not a search page. On the left one tall solid cool-grey column standing for the monthly budget. From its base, four solid horizontal bars of decreasing length step down and to the right, standing for the money splitting across clicks, each one shorter than the last. At the end of the shortest bar sits a single small solid cyan square: the one click that became a customer. Above the group, three small cool-grey squares in a row, evenly spaced. Objects drawn large and whole, filling the middle of the frame with a modest dark margin on all sides; nothing cropped by an edge. Every corner square; no rounded corners, no circles. Flat colour blocking only: no gradients, no glow, no 3D, no shadows, no outlines. Cool grey #8ba3bd and off-white #f2f5f8 on dark navy #000000. Cyan #03c3f8 on ONE small element only, well under five percent of the frame. No search field, no result list, no text, letters, numbers or words anywhere. Objects only: no people, no hands, no faces, no logos."
     },
     {
       "id": "og-google-ads-kurss",
@@ -1124,14 +1124,14 @@
       "placement": "og:image only — the page body uses an inline SVG motif.",
       "aspect": "landscape",
       "alt": "Meklēšanas rezultāti ar apmaksātu vietu augšā un cenu kolonnas",
-      "prompt": "A search field drawn as a wide solid off-white bar across the upper area with a small cyan caret at its left end. Beneath it five solid result bars of descending length in cool grey, the topmost one solid cyan to mark the paid placement. To the right, three solid columns of rising height standing for the bid, the tallest in cool grey and lightly clipped by the right edge. Objects drawn large and whole, filling the middle of the frame with a modest dark margin. Every corner square; no rounded corners. Flat colour blocking only: no gradients, no glow, no 3D, no shadows. Cool grey #8ba3bd and off-white #f2f5f8 on dark navy #020d1c. Cyan #03c3f8 on two small elements only, about five percent of the frame at most. No text, letters, numbers or words anywhere. Objects only: no people, no hands, no faces, no logos."
+      "prompt": "A search field drawn as a wide solid off-white bar across the upper area with a small cyan caret at its left end. Beneath it five solid result bars of descending length in cool grey, the topmost one solid cyan to mark the paid placement. To the right, three solid columns of rising height standing for the bid, the tallest in cool grey and lightly clipped by the right edge. Objects drawn large and whole, filling the middle of the frame with a modest dark margin. Every corner square; no rounded corners. Flat colour blocking only: no gradients, no glow, no 3D, no shadows. Cool grey #8ba3bd and off-white #f2f5f8 on dark navy #000000. Cyan #03c3f8 on two small elements only, about five percent of the frame at most. No text, letters, numbers or words anywhere. Objects only: no people, no hands, no faces, no logos."
     },
     {
       "id": "hero-liaa-eksports",
       "page": "liaa-eksporta-atbalsts",
       "aspect": "landscape",
       "alt": "Trīs dokumentu lapas blakus, vidējā atzīmēta ar zilu kvadrātu.",
-      "prompt": "Flat vector still life on solid #020d1c navy, mid-shot, objects drawn large and whole: three plain upright document sheets stand side by side in a row, slightly overlapping, each a solid cool-grey #8ba3bd rectangle carrying four short darker horizontal bars standing in for lines of text; the middle sheet is off-white #f2f5f8 and carries one small solid cyan #03c3f8 square mark in its lower corner. Behind the row, one long solid off-white horizontal bar runs off the right edge of the frame. A modest dark margin surrounds the group. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
+      "prompt": "Flat vector still life on solid #000000 navy, mid-shot, objects drawn large and whole: three plain upright document sheets stand side by side in a row, slightly overlapping, each a solid cool-grey #8ba3bd rectangle carrying four short darker horizontal bars standing in for lines of text; the middle sheet is off-white #f2f5f8 and carries one small solid cyan #03c3f8 square mark in its lower corner. Behind the row, one long solid off-white horizontal bar runs off the right edge of the frame. A modest dark margin surrounds the group. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
       "rationale": "The pillar page is about a price survey of three quotes, one of which is chosen - the three sheets say that without a word."
     },
     {
@@ -1139,7 +1139,7 @@
       "page": "eksporta-marketinga-materiali",
       "aspect": "landscape",
       "alt": "Atvērts buklets, baneru taisnstūri un video kadra rāmis.",
-      "prompt": "Flat vector still life on solid #020d1c navy, mid-shot, objects drawn large and whole: an open two-page brochure spread lies flat and slightly angled at the left, its pages solid cool-grey #8ba3bd with a wide solid off-white #f2f5f8 block on one page and three short grey bars on the other; to its right a vertical stack of three narrow solid grey banner rectangles of different widths; at the far right a single upright rectangle frame in off-white holding one small solid cyan #03c3f8 triangle pointing right. A modest dark margin surrounds the group, and only the banner stack is lightly clipped by the right edge. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
+      "prompt": "Flat vector still life on solid #000000 navy, mid-shot, objects drawn large and whole: an open two-page brochure spread lies flat and slightly angled at the left, its pages solid cool-grey #8ba3bd with a wide solid off-white #f2f5f8 block on one page and three short grey bars on the other; to its right a vertical stack of three narrow solid grey banner rectangles of different widths; at the far right a single upright rectangle frame in off-white holding one small solid cyan #03c3f8 triangle pointing right. A modest dark margin surrounds the group, and only the banner stack is lightly clipped by the right edge. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
       "rationale": "The product is brochures, banners and a video maket - the artwork shows exactly those three deliverables and nothing else."
     },
     {
@@ -1147,7 +1147,7 @@
       "page": "eksporta-telemarketings",
       "aspect": "landscape",
       "alt": "Kontaktu kartīšu režģis, divas atzīmētas, blakus kalendāra ailei ar zilu bloku.",
-      "prompt": "Flat vector composition on solid #020d1c navy, mid-shot, objects drawn large and whole: a tidy grid of nine small solid cool-grey #8ba3bd cards, each carrying one small darker square in its top-left corner and two short bars beside it; two of the nine cards are solid off-white #f2f5f8 instead. To the right, separated by empty dark space, a single tall calendar column of five stacked solid grey cells, one of which is solid cyan #03c3f8. A modest dark margin surrounds both groups. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
+      "prompt": "Flat vector composition on solid #000000 navy, mid-shot, objects drawn large and whole: a tidy grid of nine small solid cool-grey #8ba3bd cards, each carrying one small darker square in its top-left corner and two short bars beside it; two of the nine cards are solid off-white #f2f5f8 instead. To the right, separated by empty dark space, a single tall calendar column of five stacked solid grey cells, one of which is solid cyan #03c3f8. A modest dark margin surrounds both groups. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters or numbers of any kind. Cyan covers no more than five percent of the frame.",
       "rationale": "The product turns a long contact list into a few booked meetings - a grid with two marked cards next to one booked calendar slot is that sentence as a picture."
     },
     {
@@ -1155,7 +1155,7 @@
       "page": "majaslapu-izstrade",
       "aspect": "landscape",
       "alt": "Landing page pārlūka logā un tā pati lapa telefonā, abās zila poga.",
-      "prompt": "Flat vector still life on solid #020d1c navy, mid-shot, objects drawn large and whole: a wide browser window drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners and a thin darker top strip holding three small square dots at its left end; inside the window, a landing page: a large off-white #f2f5f8 hero block holding two short dark slate #3b4f6b bars for a headline and one small solid cyan #03c3f8 button below them, and under the hero block a row of three equal dark slate cards, each with one short off-white bar. Overlapping the window's lower right corner and standing in front of it, an upright smartphone drawn as a plain cool-grey rectangle with sharp square corners, no notch, no speaker slot and no side buttons, its screen showing the same page stacked vertically: an off-white hero block with two short slate bars, one small cyan button, and two slate cards beneath. A modest dark margin surrounds the group; nothing is clipped by the frame. Every corner in the picture is a sharp square corner. Purely flat colour blocking, no outlines around solid objects, no gradients, no glow, no depth, no shadows, no blur, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers or arrows of any kind. Cyan covers no more than five percent of the frame, only the two buttons.",
+      "prompt": "Flat vector still life on solid #000000 navy, mid-shot, objects drawn large and whole: a wide browser window drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners and a thin darker top strip holding three small square dots at its left end; inside the window, a landing page: a large off-white #f2f5f8 hero block holding two short dark slate #3b4f6b bars for a headline and one small solid cyan #03c3f8 button below them, and under the hero block a row of three equal dark slate cards, each with one short off-white bar. Overlapping the window's lower right corner and standing in front of it, an upright smartphone drawn as a plain cool-grey rectangle with sharp square corners, no notch, no speaker slot and no side buttons, its screen showing the same page stacked vertically: an off-white hero block with two short slate bars, one small cyan button, and two slate cards beneath. A modest dark margin surrounds the group; nothing is clipped by the frame. Every corner in the picture is a sharp square corner. Purely flat colour blocking, no outlines around solid objects, no gradients, no glow, no depth, no shadows, no blur, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers or arrows of any kind. Cyan covers no more than five percent of the frame, only the two buttons.",
       "rationale": "The service is a page that turns ad clicks into enquiries, built for the phone first - the same landing page on desktop and on a phone, with the one action marked in cyan, says that without a word."
     },
     {
@@ -1164,7 +1164,7 @@
       "aspect": "landscape",
       "placement": "Homepage hero, right column, assembled from pieces like every other page header.",
       "alt": "Viedtālrunis ar reklāmu blakus rezultātu panelim ar augošu grafiku, piltuvi un tabulu.",
-      "prompt": "Flat vector still life on solid #020d1c navy, a rich but orderly composition of agency work seen straight on, every object drawn whole with crisp edges. The group fills about two thirds of the frame's width and three quarters of its height. Left of centre, an upright smartphone drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners, no rounded corners, no notch, no speaker slot and no side buttons; its screen shows one tall ad post: a large off-white #f2f5f8 image block holding a smaller dark slate rectangle, three short dark slate #3b4f6b bars beneath it and one small solid cyan #03c3f8 button. Overlapping the phone's right edge and partly behind it, a large dashboard panel in dark slate #2c4260: along its top, four small metric tiles, each a short off-white bar above a thin grey bar; across its middle, a chart of ten slim vertical cool-grey bars rising from left to right with a thin off-white stepped line running just above their tops, the last bar off-white with a small cyan cap; along its bottom, a table of three rows, each a small grey square followed by off-white bars of different lengths. Above the panel at the upper right, a smaller slate card holding a stepped funnel of four horizontal grey bars narrowing downward, the narrowest one off-white. Below the phone at the lower left, a small audience card with a grid of twenty-four small grey squares, five of them off-white, every square sharp and in focus. Thin off-white connector lines with small square nodes run from the phone's cyan button to the chart and from the funnel down to the table. Flat colour blocking only: no outlines around solid objects, no gradients, no glow, no shadows, no depth or 3D, no blur, no soft focus, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers, currency symbols or arrows of any kind. Every corner in the picture is a sharp square corner. Cyan covers no more than five percent of the frame.",
+      "prompt": "Flat vector still life on solid #000000 navy, a rich but orderly composition of agency work seen straight on, every object drawn whole with crisp edges. The group fills about two thirds of the frame's width and three quarters of its height. Left of centre, an upright smartphone drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners, no rounded corners, no notch, no speaker slot and no side buttons; its screen shows one tall ad post: a large off-white #f2f5f8 image block holding a smaller dark slate rectangle, three short dark slate #3b4f6b bars beneath it and one small solid cyan #03c3f8 button. Overlapping the phone's right edge and partly behind it, a large dashboard panel in dark slate #2c4260: along its top, four small metric tiles, each a short off-white bar above a thin grey bar; across its middle, a chart of ten slim vertical cool-grey bars rising from left to right with a thin off-white stepped line running just above their tops, the last bar off-white with a small cyan cap; along its bottom, a table of three rows, each a small grey square followed by off-white bars of different lengths. Above the panel at the upper right, a smaller slate card holding a stepped funnel of four horizontal grey bars narrowing downward, the narrowest one off-white. Below the phone at the lower left, a small audience card with a grid of twenty-four small grey squares, five of them off-white, every square sharp and in focus. Thin off-white connector lines with small square nodes run from the phone's cyan button to the chart and from the funnel down to the table. Flat colour blocking only: no outlines around solid objects, no gradients, no glow, no shadows, no depth or 3D, no blur, no soft focus, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers, currency symbols or arrows of any kind. Every corner in the picture is a sharp square corner. Cyan covers no more than five percent of the frame.",
       "rationale": "The homepage headline is 'Reklāma, kas atmaksājas' - an ad that pays back. Owner, 14 Sep 2026: the first image a visitor sees should be richer, so the feed ad now leads into a results dashboard (bars rising under a stepped line, a funnel, a results table, an audience grid). Cyan stays on the ad's button and the tallest bar's cap."
     },
     {
@@ -1173,7 +1173,7 @@
       "aspect": "landscape",
       "placement": "Blog post cover and animated post header for /cenu-aptauja-liaa/.",
       "alt": "Starpliktuve ar trim cenu piedāvājumu rindām, vidējā atzīmēta.",
-      "prompt": "Flat vector still life on solid #020d1c navy, mid-shot, objects drawn large and whole: a large upright clipboard with square corners, its clip a small solid off-white #f2f5f8 block at the top, its sheet a solid cool-grey #8ba3bd panel carrying three wide horizontal rows separated by thin dark gaps; each row holds a short darker bar at its left and a solid bar of a different length at its right, like three quotes being compared; the middle row's right-hand bar is off-white #f2f5f8 and ends in one small solid cyan #03c3f8 square. To the right of the clipboard, separated by empty dark space, a slim off-white pen lies diagonally. A modest dark margin surrounds both objects. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers, currency symbols or ticks drawn as letters of any kind. Cyan covers no more than five percent of the frame.",
+      "prompt": "Flat vector still life on solid #000000 navy, mid-shot, objects drawn large and whole: a large upright clipboard with square corners, its clip a small solid off-white #f2f5f8 block at the top, its sheet a solid cool-grey #8ba3bd panel carrying three wide horizontal rows separated by thin dark gaps; each row holds a short darker bar at its left and a solid bar of a different length at its right, like three quotes being compared; the middle row's right-hand bar is off-white #f2f5f8 and ends in one small solid cyan #03c3f8 square. To the right of the clipboard, separated by empty dark space, a slim off-white pen lies diagonally. A modest dark margin surrounds both objects. Every corner is square. Purely flat colour blocking, no outlines, no gradients, no glow, no depth, no shadows, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers, currency symbols or ticks drawn as letters of any kind. Cyan covers no more than five percent of the frame.",
       "rationale": "The post explains how to compare three quotes and document the choice. A clipboard of three compared rows with one marked says that without a word, and it differs from the LIAA pillar's three standing documents."
     },
     {
@@ -1217,7 +1217,7 @@
       "page": "google-ads-pakalpojumi",
       "aspect": "landscape",
       "alt": "Meklēšanas rezultātu lapa pārlūka logā ar apmaksāto rezultātu augšā un produktu kartītēm, blakus stabiņu diagramma.",
-      "prompt": "Flat vector still life on solid #020d1c navy, mid-shot, objects drawn large and whole: a wide browser window drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners and a thin darker top strip holding three small square dots at its left end; inside the window, near the top, a long off-white #f2f5f8 search field with one small solid cyan #03c3f8 square at its left end; beneath the search field, a row of four equal square-cornered product cards, each an off-white block standing on a short dark slate #3b4f6b bar; beneath the cards, three long horizontal dark slate result bars stacked downward, the topmost one marked at its left end by a small solid cyan square as the paid placement. To the right of the window and overlapping its lower right corner, a square-cornered dark slate #3b4f6b panel standing in front of it, holding four solid vertical bars rising from left to right, three cool grey and the tallest one solid cyan. A modest dark margin surrounds the group; nothing is clipped by the frame. Every corner in the picture is a sharp square corner. Purely flat colour blocking, no outlines around solid objects, no gradients, no glow, no depth, no shadows, no blur, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers or arrows of any kind. Cyan covers no more than five percent of the frame, only the small square in the search field, the paid-result marker and the tallest bar.",
+      "prompt": "Flat vector still life on solid #000000 navy, mid-shot, objects drawn large and whole: a wide browser window drawn as a plain cool-grey #8ba3bd rectangle with sharp square corners and a thin darker top strip holding three small square dots at its left end; inside the window, near the top, a long off-white #f2f5f8 search field with one small solid cyan #03c3f8 square at its left end; beneath the search field, a row of four equal square-cornered product cards, each an off-white block standing on a short dark slate #3b4f6b bar; beneath the cards, three long horizontal dark slate result bars stacked downward, the topmost one marked at its left end by a small solid cyan square as the paid placement. To the right of the window and overlapping its lower right corner, a square-cornered dark slate #3b4f6b panel standing in front of it, holding four solid vertical bars rising from left to right, three cool grey and the tallest one solid cyan. A modest dark margin surrounds the group; nothing is clipped by the frame. Every corner in the picture is a sharp square corner. Purely flat colour blocking, no outlines around solid objects, no gradients, no glow, no depth, no shadows, no blur, no white background anywhere, no people, hands, faces or logos, no text, letters, numbers or arrows of any kind. Cyan covers no more than five percent of the frame, only the small square in the search field, the paid-result marker and the tallest bar.",
       "rationale": "Header for the Google Ads service page (3 Nov 2026): paid search above results plus Shopping cards and a result chart, so it reads as managed Google Ads rather than the course's bid-over-query motif it borrowed at first."
     }
   ]
