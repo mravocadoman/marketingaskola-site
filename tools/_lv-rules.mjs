@@ -6,6 +6,7 @@
 export const LV_RULES = [
   'Raksti dabiskā latviešu valodā, kā to rakstītu latviešu mārketinga speciālists, nevis tulkotājs: latviskas teikumu konstrukcijas, nevis angļu.',
   'Lieto nozares valodu, kā Latvijas mārketinga speciālisti runā paši: kampaņas optimizācija, konversijas, targetings, landing page, remārketings, ROAS, CTR, A/B tests ir normāli. Nepārlatvisko terminus un neizdomā jaunvārdus to vietā (nevis "galamērķa lapa", "potenciālo klientu šķirošana"). Dabiskums nozīmē latviskus teikumus, nevis tīrradņus.',
+  'Ja latviešu vārds ir neskaidrs vai var nozīmēt ko citu, lieto angļu mārketinga vai IT terminu: konektors (nevis "savienojums"), ad angle (nevis "leņķis"), hook, CTA, skalēt, workspace, workbook, scheduled task, placeholder, primary text. Skaidrus ikdienas vārdus atstāj latviski.',
   'Noteikumi:',
   '- Uzruna ar "Tu"; "Tu, Tev, Tavs" ar lielo burtu. Raksti dzimtei neitrāli: bez divdabjiem, kas atklāj lasītāja dzimti.',
   '- Nelieto domuzīmes un garās svītras kā pieturzīmes. Lieto kolu, komatu vai punktu.',
